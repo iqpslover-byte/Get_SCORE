@@ -129,7 +129,7 @@
     "model": "v3",
     "raan_at_net": null,
     "site_ref": "Guiana Space Centre (FRA)",
-    "updated_at": "2026-11-29T12:02:44+00:00",
+    "updated_at": "2026-11-30T13:50:42+00:00",
     "warnings": [],
     "zones": [],
     "zones_debris": []
@@ -1774,10 +1774,13 @@
   },
   "2026-electron-strix-launch-14": {
    "ans": null,
-   "flags": [],
-   "frozen_at": null,
+   "flags": [
+    "vanished-before-status",
+    "no-navwarn"
+   ],
+   "frozen_at": "2026-11-30T13:50:42+00:00",
    "lat": -39.260881,
-   "liftoff": null,
+   "liftoff": "2026-11-30T00:00:00Z",
    "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
    "lon": 177.865826,
    "lsp": "Rocket Lab",
@@ -2828,7 +2831,7 @@
     "model": "v3",
     "raan_at_net": null,
     "site_ref": "Kennedy Space Center (USA)",
-    "updated_at": "2026-11-29T12:02:44+00:00",
+    "updated_at": "2026-11-30T13:50:42+00:00",
     "warnings": [],
     "zones": [],
     "zones_debris": []
@@ -2962,16 +2965,18 @@
    "rocket": "Falcon 9 Block 5",
    "status": "Launch Successful"
   },
-  "2026-falcon-9-block-5-cygnus-crs-2-ng-25": {
+  "2026-falcon-9-block-5-cygnus-crs-2-ng-25-s-s-james-jim-a-lovell": {
    "ans": null,
-   "flags": [],
-   "frozen_at": null,
+   "flags": [
+    "renamed"
+   ],
+   "frozen_at": "2026-11-30T13:50:42+00:00",
    "lat": 28.56194122,
-   "liftoff": null,
+   "liftoff": "2026-11-29T15:47:23Z",
    "location": "Cape Canaveral SFS, FL, USA",
    "lon": -80.57735736,
    "lsp": "SpaceX",
-   "name": "Falcon 9 Block 5 | Cygnus CRS-2 NG-25",
+   "name": "Falcon 9 Block 5 | Cygnus CRS-2 NG-25 (S.S. James “Jim” A. Lovell)",
    "net_first": "2026-11-29T15:49:00Z",
    "net_last": "2026-11-29T15:47:23Z",
    "orbit": "Low Earth Orbit",
@@ -2992,7 +2997,7 @@
     "model": "v3",
     "raan_at_net": 198.36,
     "site_ref": "Kennedy Space Center (USA)",
-    "updated_at": "2026-11-29T12:02:44+00:00",
+    "updated_at": "2026-11-30T13:50:42+00:00",
     "warnings": [
      "IV-1141/26"
     ],
@@ -3084,7 +3089,7 @@
     ]
    },
    "rocket": "Falcon 9 Block 5",
-   "status": "Go for Launch"
+   "status": "Launch Successful"
   },
   "2026-falcon-9-block-5-dragon-crs-2-spx-35": {
    "ans": {
@@ -3581,7 +3586,7 @@
     "model": "v3",
     "raan_at_net": null,
     "site_ref": "Vandenberg SFB (USA)",
-    "updated_at": "2026-11-29T12:02:44+00:00",
+    "updated_at": "2026-11-30T13:50:42+00:00",
     "warnings": [],
     "zones": [],
     "zones_debris": [
@@ -14262,16 +14267,18 @@
   },
   "2026-falcon-9-block-5-ussf-380": {
    "ans": null,
-   "flags": [],
-   "frozen_at": null,
+   "flags": [
+    "no-navwarn"
+   ],
+   "frozen_at": "2026-11-30T13:50:42+00:00",
    "lat": 34.632,
-   "liftoff": null,
+   "liftoff": "2026-11-30T04:22:05Z",
    "location": "Vandenberg SFB, CA, USA",
    "lon": -120.611,
    "lsp": "SpaceX",
    "name": "Falcon 9 Block 5 | USSF-380",
    "net_first": "2026-11-28T04:53:00Z",
-   "net_last": "2026-11-30T02:26:00Z",
+   "net_last": "2026-11-30T04:22:05Z",
    "orbit": "Low Earth Orbit",
    "pad": "Space Launch Complex 4E",
    "pred": {
@@ -14290,7 +14297,7 @@
     "model": "v3",
     "raan_at_net": null,
     "site_ref": "Vandenberg SFB (USA)",
-    "updated_at": "2026-11-29T12:02:44+00:00",
+    "updated_at": "2026-11-30T13:50:42+00:00",
     "warnings": [],
     "zones": [],
     "zones_debris": [
@@ -14327,7 +14334,7 @@
     ]
    },
    "rocket": "Falcon 9 Block 5",
-   "status": "Go for Launch"
+   "status": "Launch in Flight"
   },
   "2026-falcon-9-block-5-ussf-385": {
    "ans": {
@@ -16698,7 +16705,7 @@
     "model": "v3",
     "raan_at_net": null,
     "site_ref": null,
-    "updated_at": "2026-11-29T12:02:44+00:00",
+    "updated_at": "2026-11-30T13:50:42+00:00",
     "warnings": [],
     "zones": [],
     "zones_debris": [
@@ -17580,7 +17587,7 @@
     "model": "v3",
     "raan_at_net": null,
     "site_ref": "海南商業宇宙発射場 (CHN)",
-    "updated_at": "2026-11-29T12:02:44+00:00",
+    "updated_at": "2026-11-30T13:50:42+00:00",
     "warnings": [],
     "zones": [],
     "zones_debris": []
@@ -19766,10 +19773,13 @@
   },
   "2026-lvm-3-gaganyaan-1": {
    "ans": null,
-   "flags": [],
-   "frozen_at": null,
+   "flags": [
+    "vanished-before-status",
+    "no-navwarn"
+   ],
+   "frozen_at": "2026-11-30T13:50:42+00:00",
    "lat": 13.7199,
-   "liftoff": null,
+   "liftoff": "2026-11-30T00:00:00Z",
    "location": "Satish Dhawan Space Centre, India",
    "lon": 80.2304,
    "lsp": "Indian Space Research Organization",
@@ -20178,11 +20188,13 @@
   "2026-pslv-xl-tds-01": {
    "ans": null,
    "flags": [
-    "non-leo"
+    "non-leo",
+    "vanished-before-status",
+    "no-navwarn"
    ],
-   "frozen_at": null,
+   "frozen_at": "2026-11-30T13:50:42+00:00",
    "lat": 13.733,
-   "liftoff": null,
+   "liftoff": "2026-11-30T00:00:00Z",
    "location": "Satish Dhawan Space Centre, India",
    "lon": 80.235,
    "lsp": "Indian Space Research Organization",
