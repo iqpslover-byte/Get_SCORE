@@ -129,7 +129,7 @@
     "model": "v3",
     "raan_at_net": null,
     "site_ref": "Guiana Space Centre (FRA)",
-    "updated_at": "2026-12-01T21:16:48+00:00",
+    "updated_at": "2026-12-03T02:28:03+00:00",
     "warnings": [],
     "zones": [],
     "zones_debris": []
@@ -2835,7 +2835,7 @@
     "model": "v3",
     "raan_at_net": 165.26,
     "site_ref": "Kennedy Space Center (USA)",
-    "updated_at": "2026-12-01T21:16:48+00:00",
+    "updated_at": "2026-12-03T02:28:03+00:00",
     "warnings": [
      "IV-1161/26"
     ],
@@ -3695,7 +3695,7 @@
    "lsp": "SpaceX",
    "name": "Falcon 9 Block 5 | NROL-132",
    "net_first": "2026-12-02T20:30:00Z",
-   "net_last": "2026-12-03T20:16:00Z",
+   "net_last": "2026-12-04T20:02:00Z",
    "orbit": "Low Earth Orbit",
    "pad": "Space Launch Complex 4E",
    "pred": {
@@ -3714,7 +3714,7 @@
     "model": "v3",
     "raan_at_net": null,
     "site_ref": "Vandenberg SFB (USA)",
-    "updated_at": "2026-12-01T21:16:48+00:00",
+    "updated_at": "2026-12-03T02:28:03+00:00",
     "warnings": [],
     "zones": [],
     "zones_debris": [
@@ -4414,23 +4414,139 @@
    "orbit": "Polar Orbit",
    "pad": "Space Launch Complex 4E",
    "pred": {
-    "az_measured": null,
-    "az_used": null,
+    "az_measured": 177.4,
+    "az_used": 177.4,
     "corridor": [
      153,
      240
     ],
-    "debris_warnings": [],
-    "dir": null,
-    "incl": null,
-    "incl_method": null,
+    "debris_warnings": [
+     "HYDROPAC-3560/26"
+    ],
+    "dir": "south",
+    "incl": 87.85,
+    "incl_method": "bearing",
     "model": "v3",
-    "raan_at_net": null,
+    "raan_at_net": 12.31,
     "site_ref": "Vandenberg SFB (USA)",
-    "updated_at": "2026-12-01T21:16:48+00:00",
-    "warnings": [],
-    "zones": [],
-    "zones_debris": []
+    "updated_at": "2026-12-03T02:28:03+00:00",
+    "warnings": [
+     "XII-857/26"
+    ],
+    "zones": [
+     [
+      [
+       30.333333333333332,
+       -120.58333333333333
+      ],
+      [
+       30.383333333333333,
+       -120.46666666666667
+      ],
+      [
+       31.066666666666666,
+       -120.28333333333333
+      ],
+      [
+       31.566666666666666,
+       -120.46666666666667
+      ],
+      [
+       33.9,
+       -120.46666666666667
+      ],
+      [
+       34.233333333333334,
+       -120.38333333333334
+      ],
+      [
+       34.45,
+       -120.38333333333334
+      ],
+      [
+       34.733333333333334,
+       -120.61666666666666
+      ],
+      [
+       34.6,
+       -120.73333333333333
+      ],
+      [
+       33.916666666666664,
+       -120.66666666666667
+      ],
+      [
+       31.566666666666666,
+       -120.7
+      ],
+      [
+       31.016666666666666,
+       -120.8
+      ]
+     ],
+     [
+      [
+       30.416666666666668,
+       -120.4
+      ],
+      [
+       30.316666666666666,
+       -120.15
+      ],
+      [
+       29.8,
+       -119.86666666666666
+      ],
+      [
+       29.566666666666666,
+       -119.9
+      ],
+      [
+       29.383333333333333,
+       -120.31666666666666
+      ],
+      [
+       29.5,
+       -120.58333333333333
+      ],
+      [
+       30.0,
+       -120.86666666666666
+      ],
+      [
+       30.233333333333334,
+       -120.81666666666666
+      ]
+     ]
+    ],
+    "zones_debris": [
+     [
+      [
+       -37.7,
+       22.3
+      ],
+      [
+       -37.63333333333333,
+       25.566666666666666
+      ],
+      [
+       -47.8,
+       25.233333333333334
+      ],
+      [
+       -59.9,
+       24.75
+      ],
+      [
+       -59.9,
+       19.966666666666665
+      ],
+      [
+       -47.666666666666664,
+       21.35
+      ]
+     ]
+    ]
    },
    "rocket": "Falcon 9 Block 5",
    "status": "To Be Confirmed"
@@ -17754,7 +17870,7 @@
     "model": "v3",
     "raan_at_net": null,
     "site_ref": "海南商業宇宙発射場 (CHN)",
-    "updated_at": "2026-12-01T21:16:48+00:00",
+    "updated_at": "2026-12-03T02:28:03+00:00",
     "warnings": [],
     "zones": [],
     "zones_debris": []
@@ -20974,10 +21090,14 @@
   },
   "2026-spectrum-at-astra-and-others-spectrum-flight-3": {
    "ans": null,
-   "flags": [],
-   "frozen_at": null,
+   "flags": [
+    "vanished-before-status",
+    "no-navwarn",
+    "ambiguous-cospar"
+   ],
+   "frozen_at": "2026-12-03T02:28:03+00:00",
    "lat": 69.1084,
-   "liftoff": null,
+   "liftoff": "2026-11-26T20:00:00Z",
    "location": "Andøya Spaceport",
    "lon": 15.5895,
    "lsp": "Isar Aerospace",
