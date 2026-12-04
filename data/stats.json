@@ -95,6 +95,11 @@
     "sd": 0.0
    }
   },
+  "Kinetica 1 @ Haiyang Oriental Spaceport": {
+   "incl": null,
+   "n": 2,
+   "raan": null
+  },
   "Kinetica 1 @ 酒泉衛星発射センター (CHN)": {
    "incl": null,
    "n": 3,
@@ -107,7 +112,7 @@
   },
   "Kuaizhou 11 @ 酒泉衛星発射センター (CHN)": {
    "incl": null,
-   "n": 2,
+   "n": 3,
    "raan": null
   },
   "Long March 10B @ 海南商業宇宙発射場 (CHN)": {
@@ -249,7 +254,7 @@
    "n": 39,
    "sd": 16.132
   },
-  "n": 94,
+  "n": 97,
   "raan": {
    "mae": 29.684,
    "mean": -2.267,
@@ -257,5 +262,5 @@
    "sd": 59.218
   }
  },
- "updated_at": "2026-12-03T02:28:06+00:00"
+ "updated_at": "2026-12-04T04:25:13+00:00"
 }
