@@ -129,7 +129,7 @@
     "model": "v3",
     "raan_at_net": null,
     "site_ref": "Guiana Space Centre (FRA)",
-    "updated_at": "2026-12-06T12:01:28+00:00",
+    "updated_at": "2026-12-07T13:38:21+00:00",
     "warnings": [],
     "zones": [],
     "zones_debris": []
@@ -4230,7 +4230,7 @@
     "model": "v3",
     "raan_at_net": null,
     "site_ref": "Vandenberg SFB (USA)",
-    "updated_at": "2026-12-06T12:01:28+00:00",
+    "updated_at": "2026-12-07T13:38:21+00:00",
     "warnings": [],
     "zones": [],
     "zones_debris": []
@@ -4513,7 +4513,7 @@
     "model": "v3",
     "raan_at_net": 14.8,
     "site_ref": "Vandenberg SFB (USA)",
-    "updated_at": "2026-12-06T12:01:28+00:00",
+    "updated_at": "2026-12-07T13:38:21+00:00",
     "warnings": [
      "XII-857/26"
     ],
@@ -15428,7 +15428,7 @@
     "model": "v3",
     "raan_at_net": null,
     "site_ref": "Vandenberg SFB (USA)",
-    "updated_at": "2026-12-06T12:01:28+00:00",
+    "updated_at": "2026-12-07T13:38:21+00:00",
     "warnings": [],
     "zones": [],
     "zones_debris": []
@@ -18147,7 +18147,7 @@
     "model": "v3",
     "raan_at_net": null,
     "site_ref": "海南商業宇宙発射場 (CHN)",
-    "updated_at": "2026-12-06T12:01:28+00:00",
+    "updated_at": "2026-12-07T13:38:21+00:00",
     "warnings": [],
     "zones": [],
     "zones_debris": []
@@ -18751,15 +18751,15 @@
    "lsp": "China Aerospace Science and Technology Corporation",
    "name": "Long March 4B | Unknown Payload",
    "net_first": "2026-12-09T23:25:00Z",
-   "net_last": "2026-12-09T23:25:00Z",
+   "net_last": "2026-12-11T03:10:00Z",
    "orbit": "Unknown",
    "pad": "Launch Area 94 (SLS-2 / 603)",
    "pred": {
     "az_measured": null,
     "az_used": null,
     "corridor": [
-     130,
-     160
+     160,
+     200
     ],
     "debris_warnings": [],
     "dir": null,
@@ -18767,8 +18767,8 @@
     "incl_method": null,
     "model": "v3",
     "raan_at_net": null,
-    "site_ref": "酒泉衛星発射センター (CHN)",
-    "updated_at": "2026-12-06T12:01:28+00:00",
+    "site_ref": "太原衛星発射センター (CHN)",
+    "updated_at": "2026-12-07T13:38:21+00:00",
     "warnings": [],
     "zones": [],
     "zones_debris": []
