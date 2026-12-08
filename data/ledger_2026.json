@@ -129,7 +129,7 @@
     "model": "v3",
     "raan_at_net": null,
     "site_ref": "Guiana Space Centre (FRA)",
-    "updated_at": "2026-12-07T13:38:21+00:00",
+    "updated_at": "2026-12-08T14:33:04+00:00",
     "warnings": [],
     "zones": [],
     "zones_debris": []
@@ -1175,7 +1175,7 @@
    "lsp": "Rocket Lab",
    "name": "Electron | BlackSky Gen-3 6",
    "net_first": "2026-09-30T00:00:00Z",
-   "net_last": "2026-09-30T00:00:00Z",
+   "net_last": "2026-12-11T06:00:00Z",
    "orbit": "Low Earth Orbit",
    "pad": "Unknown Pad",
    "pred": {
@@ -1189,16 +1189,16 @@
     "dir": null,
     "incl": null,
     "incl_method": null,
-    "model": "v2",
+    "model": "v3",
     "raan_at_net": null,
     "site_ref": "Rocket Lab LC-1 (NZL)",
-    "updated_at": "2026-09-18T08:18:26+00:00",
+    "updated_at": "2026-12-08T14:33:04+00:00",
     "warnings": [],
     "zones": [],
     "zones_debris": []
    },
    "rocket": "Electron",
-   "status": "To Be Determined"
+   "status": "To Be Confirmed"
   },
   "2026-electron-happily-ever-faster-blacksky-gen-3-5": {
    "ans": {
@@ -2194,10 +2194,14 @@
    "status": "Launch Successful"
   },
   "2026-electron-we-re-not-hawking-around-3x-hawkeye-360": {
-   "ans": null,
+   "ans": {
+    "checked_at": "2026-12-08T14:33:04+00:00",
+    "identified": false
+   },
    "flags": [
     "vanished-before-status",
-    "ambiguous-cospar"
+    "ambiguous-cospar",
+    "no-tle-timeout"
    ],
    "frozen_at": "2026-10-24T08:11:35+00:00",
    "lat": -39.260881,
@@ -4217,23 +4221,123 @@
    "orbit": "Unknown",
    "pad": "Space Launch Complex 4E",
    "pred": {
-    "az_measured": null,
-    "az_used": null,
+    "az_measured": 219.8,
+    "az_used": 219.8,
     "corridor": [
      153,
      240
     ],
-    "debris_warnings": [],
-    "dir": null,
-    "incl": null,
-    "incl_method": null,
+    "debris_warnings": [
+     "HYDROPAC-3613/26"
+    ],
+    "dir": "south",
+    "incl": 121.77,
+    "incl_method": "bearing",
     "model": "v3",
-    "raan_at_net": null,
+    "raan_at_net": 323.63,
     "site_ref": "Vandenberg SFB (USA)",
-    "updated_at": "2026-12-07T13:38:21+00:00",
-    "warnings": [],
-    "zones": [],
-    "zones_debris": []
+    "updated_at": "2026-12-08T14:33:04+00:00",
+    "warnings": [
+     "XII-866/26"
+    ],
+    "zones": [
+     [
+      [
+       34.46666666666667,
+       -120.46666666666667
+      ],
+      [
+       33.55,
+       -121.06666666666666
+      ],
+      [
+       31.3,
+       -123.6
+      ],
+      [
+       31.55,
+       -123.73333333333333
+      ],
+      [
+       31.95,
+       -123.53333333333333
+      ],
+      [
+       32.75,
+       -122.41666666666667
+      ],
+      [
+       34.65,
+       -120.81666666666666
+      ],
+      [
+       34.766666666666666,
+       -120.63333333333334
+      ]
+     ],
+     [
+      [
+       31.65,
+       -123.98333333333333
+      ],
+      [
+       31.55,
+       -123.73333333333333
+      ],
+      [
+       31.05,
+       -123.45
+      ],
+      [
+       30.816666666666666,
+       -123.5
+      ],
+      [
+       30.633333333333333,
+       -123.93333333333334
+      ],
+      [
+       30.733333333333334,
+       -124.18333333333334
+      ],
+      [
+       31.25,
+       -124.46666666666667
+      ],
+      [
+       31.466666666666665,
+       -124.41666666666667
+      ]
+     ]
+    ],
+    "zones_debris": [
+     [
+      [
+       -55.6,
+       83.58333333333333
+      ],
+      [
+       -53.9,
+       112.0
+      ],
+      [
+       -46.46666666666667,
+       134.96666666666667
+      ],
+      [
+       -49.03333333333333,
+       136.16666666666666
+      ],
+      [
+       -56.35,
+       113.56666666666666
+      ],
+      [
+       -58.166666666666664,
+       85.05
+      ]
+     ]
+    ]
    },
    "rocket": "Falcon 9 Block 5",
    "status": "Go for Launch"
@@ -4486,9 +4590,9 @@
   "2026-falcon-9-block-5-oneweb-21": {
    "ans": null,
    "flags": [],
-   "frozen_at": null,
+   "frozen_at": "2026-12-08T14:33:04+00:00",
    "lat": 34.632,
-   "liftoff": null,
+   "liftoff": "2026-12-07T15:50:00Z",
    "location": "Vandenberg SFB, CA, USA",
    "lon": -120.611,
    "lsp": "SpaceX",
@@ -4513,7 +4617,7 @@
     "model": "v3",
     "raan_at_net": 14.8,
     "site_ref": "Vandenberg SFB (USA)",
-    "updated_at": "2026-12-07T13:38:21+00:00",
+    "updated_at": "2026-12-08T14:33:04+00:00",
     "warnings": [
      "XII-857/26"
     ],
@@ -4633,7 +4737,7 @@
     ]
    },
    "rocket": "Falcon 9 Block 5",
-   "status": "Go for Launch"
+   "status": "Launch Successful"
   },
   "2026-falcon-9-block-5-project-starfall-demonstration-mission": {
    "ans": {
@@ -8811,7 +8915,7 @@
    "lsp": "SpaceX",
    "name": "Falcon 9 Block 5 | Starlink Group 15-21",
    "net_first": "2026-11-01T05:11:00Z",
-   "net_last": "2026-11-30T00:00:00Z",
+   "net_last": "2026-12-18T21:14:00Z",
    "orbit": "Low Earth Orbit",
    "pad": "Space Launch Complex 4E",
    "pred": {
@@ -8828,13 +8932,13 @@
     "model": "v3",
     "raan_at_net": null,
     "site_ref": "Vandenberg SFB (USA)",
-    "updated_at": "2026-11-20T11:47:12+00:00",
+    "updated_at": "2026-12-08T14:33:04+00:00",
     "warnings": [],
     "zones": [],
     "zones_debris": []
    },
    "rocket": "Falcon 9 Block 5",
-   "status": "To Be Determined"
+   "status": "Go for Launch"
   },
   "2026-falcon-9-block-5-starlink-group-15-22": {
    "ans": {
@@ -14327,6 +14431,44 @@
    "rocket": "Falcon 9 Block 5",
    "status": "Launch Successful"
   },
+  "2026-falcon-9-block-5-ussf-321": {
+   "ans": null,
+   "flags": [
+    "renamed"
+   ],
+   "frozen_at": null,
+   "lat": 34.632,
+   "liftoff": null,
+   "location": "Vandenberg SFB, CA, USA",
+   "lon": -120.611,
+   "lsp": "SpaceX",
+   "name": "Falcon 9 Block 5 | USSF-321",
+   "net_first": "2026-12-13T00:20:00Z",
+   "net_last": "2026-12-13T00:20:00Z",
+   "orbit": "Polar Orbit",
+   "pad": "Space Launch Complex 4E",
+   "pred": {
+    "az_measured": null,
+    "az_used": null,
+    "corridor": [
+     153,
+     240
+    ],
+    "debris_warnings": [],
+    "dir": null,
+    "incl": null,
+    "incl_method": null,
+    "model": "v3",
+    "raan_at_net": null,
+    "site_ref": "Vandenberg SFB (USA)",
+    "updated_at": "2026-12-08T14:33:04+00:00",
+    "warnings": [],
+    "zones": [],
+    "zones_debris": []
+   },
+   "rocket": "Falcon 9 Block 5",
+   "status": "Go for Launch"
+  },
   "2026-falcon-9-block-5-ussf-366": {
    "ans": {
     "checked_at": "2026-08-29T10:09:13+00:00",
@@ -15400,7 +15542,7 @@
    "rocket": "Falcon 9 Block 5",
    "status": "Go for Launch"
   },
-  "2026-falcon-9-block-5-ussf-xxx-th-4": {
+  "2026-falcon-9-block-5-ussf-xxx-r-8": {
    "ans": null,
    "flags": [],
    "frozen_at": null,
@@ -15409,10 +15551,10 @@
    "location": "Vandenberg SFB, CA, USA",
    "lon": -120.611,
    "lsp": "SpaceX",
-   "name": "Falcon 9 Block 5 | USSF-xxx (\"TH-4\")",
-   "net_first": "2026-12-13T00:20:00Z",
-   "net_last": "2026-12-13T00:20:00Z",
-   "orbit": "Polar Orbit",
+   "name": "Falcon 9 Block 5 | USSF-xxx (\"R-8\")",
+   "net_first": "2026-12-16T02:35:00Z",
+   "net_last": "2026-12-16T02:35:00Z",
+   "orbit": "Low Earth Orbit",
    "pad": "Space Launch Complex 4E",
    "pred": {
     "az_measured": null,
@@ -15428,7 +15570,7 @@
     "model": "v3",
     "raan_at_net": null,
     "site_ref": "Vandenberg SFB (USA)",
-    "updated_at": "2026-12-07T13:38:21+00:00",
+    "updated_at": "2026-12-08T14:33:04+00:00",
     "warnings": [],
     "zones": [],
     "zones_debris": []
@@ -18130,7 +18272,7 @@
    "lsp": "China Aerospace Science and Technology Corporation",
    "name": "Long March 12 | SatNet LEO Group TBD?",
    "net_first": "2026-11-05T20:00:00Z",
-   "net_last": "2026-12-10T07:00:00Z",
+   "net_last": "2026-12-14T07:25:00Z",
    "orbit": "Low Earth Orbit",
    "pad": "Commercial LC-2",
    "pred": {
@@ -18147,13 +18289,13 @@
     "model": "v3",
     "raan_at_net": null,
     "site_ref": "海南商業宇宙発射場 (CHN)",
-    "updated_at": "2026-12-07T13:38:21+00:00",
+    "updated_at": "2026-12-08T14:33:04+00:00",
     "warnings": [],
     "zones": [],
     "zones_debris": []
    },
    "rocket": "Long March 12",
-   "status": "To Be Confirmed"
+   "status": "Go for Launch"
   },
   "2026-long-march-12a-flight-2": {
    "ans": null,
@@ -18768,7 +18910,7 @@
     "model": "v3",
     "raan_at_net": null,
     "site_ref": "太原衛星発射センター (CHN)",
-    "updated_at": "2026-12-07T13:38:21+00:00",
+    "updated_at": "2026-12-08T14:33:04+00:00",
     "warnings": [],
     "zones": [],
     "zones_debris": []
@@ -19310,11 +19452,15 @@
    "status": "Launch Successful"
   },
   "2026-long-march-6a-yaogan-50-03": {
-   "ans": null,
+   "ans": {
+    "checked_at": "2026-12-08T14:33:04+00:00",
+    "identified": false
+   },
    "flags": [
     "renamed",
     "no-navwarn",
-    "ambiguous-cospar"
+    "ambiguous-cospar",
+    "no-tle-timeout"
    ],
    "frozen_at": "2026-10-24T08:11:35+00:00",
    "lat": 38.8583,
