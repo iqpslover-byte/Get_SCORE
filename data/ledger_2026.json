@@ -129,7 +129,7 @@
     "model": "v3",
     "raan_at_net": null,
     "site_ref": "Guiana Space Centre (FRA)",
-    "updated_at": "2026-12-08T14:33:04+00:00",
+    "updated_at": "2026-12-09T16:53:16+00:00",
     "warnings": [],
     "zones": [],
     "zones_debris": []
@@ -1192,7 +1192,7 @@
     "model": "v3",
     "raan_at_net": null,
     "site_ref": "Rocket Lab LC-1 (NZL)",
-    "updated_at": "2026-12-08T14:33:04+00:00",
+    "updated_at": "2026-12-09T16:53:16+00:00",
     "warnings": [],
     "zones": [],
     "zones_debris": []
@@ -4217,7 +4217,7 @@
    "lsp": "SpaceX",
    "name": "Falcon 9 Block 5 | NROL-53",
    "net_first": "2026-12-10T13:50:00Z",
-   "net_last": "2026-12-10T14:01:00Z",
+   "net_last": "2026-12-10T14:00:00Z",
    "orbit": "Unknown",
    "pad": "Space Launch Complex 4E",
    "pred": {
@@ -4234,9 +4234,9 @@
     "incl": 121.77,
     "incl_method": "bearing",
     "model": "v3",
-    "raan_at_net": 323.63,
+    "raan_at_net": 323.38,
     "site_ref": "Vandenberg SFB (USA)",
-    "updated_at": "2026-12-08T14:33:04+00:00",
+    "updated_at": "2026-12-09T16:53:16+00:00",
     "warnings": [
      "XII-866/26"
     ],
@@ -8641,6 +8641,42 @@
    "rocket": "Falcon 9 Block 5",
    "status": "Launch Successful"
   },
+  "2026-falcon-9-block-5-starlink-group-15-19": {
+   "ans": null,
+   "flags": [],
+   "frozen_at": null,
+   "lat": 34.632,
+   "liftoff": null,
+   "location": "Vandenberg SFB, CA, USA",
+   "lon": -120.611,
+   "lsp": "SpaceX",
+   "name": "Falcon 9 Block 5 | Starlink Group 15-19",
+   "net_first": "2026-12-21T20:30:00Z",
+   "net_last": "2026-12-21T20:30:00Z",
+   "orbit": "Low Earth Orbit",
+   "pad": "Space Launch Complex 4E",
+   "pred": {
+    "az_measured": null,
+    "az_used": null,
+    "corridor": [
+     153,
+     240
+    ],
+    "debris_warnings": [],
+    "dir": null,
+    "incl": null,
+    "incl_method": null,
+    "model": "v3",
+    "raan_at_net": null,
+    "site_ref": "Vandenberg SFB (USA)",
+    "updated_at": "2026-12-09T16:53:16+00:00",
+    "warnings": [],
+    "zones": [],
+    "zones_debris": []
+   },
+   "rocket": "Falcon 9 Block 5",
+   "status": "Go for Launch"
+  },
   "2026-falcon-9-block-5-starlink-group-15-20": {
    "ans": {
     "checked_at": "2026-08-28T15:26:30+00:00",
@@ -8932,7 +8968,7 @@
     "model": "v3",
     "raan_at_net": null,
     "site_ref": "Vandenberg SFB (USA)",
-    "updated_at": "2026-12-08T14:33:04+00:00",
+    "updated_at": "2026-12-09T16:53:16+00:00",
     "warnings": [],
     "zones": [],
     "zones_debris": []
@@ -14461,7 +14497,7 @@
     "model": "v3",
     "raan_at_net": null,
     "site_ref": "Vandenberg SFB (USA)",
-    "updated_at": "2026-12-08T14:33:04+00:00",
+    "updated_at": "2026-12-09T16:53:16+00:00",
     "warnings": [],
     "zones": [],
     "zones_debris": []
@@ -15570,7 +15606,7 @@
     "model": "v3",
     "raan_at_net": null,
     "site_ref": "Vandenberg SFB (USA)",
-    "updated_at": "2026-12-08T14:33:04+00:00",
+    "updated_at": "2026-12-09T16:53:16+00:00",
     "warnings": [],
     "zones": [],
     "zones_debris": []
@@ -18289,7 +18325,7 @@
     "model": "v3",
     "raan_at_net": null,
     "site_ref": "海南商業宇宙発射場 (CHN)",
-    "updated_at": "2026-12-08T14:33:04+00:00",
+    "updated_at": "2026-12-09T16:53:16+00:00",
     "warnings": [],
     "zones": [],
     "zones_debris": []
@@ -18910,7 +18946,7 @@
     "model": "v3",
     "raan_at_net": null,
     "site_ref": "太原衛星発射センター (CHN)",
-    "updated_at": "2026-12-08T14:33:04+00:00",
+    "updated_at": "2026-12-09T16:53:16+00:00",
     "warnings": [],
     "zones": [],
     "zones_debris": []
