@@ -17,8 +17,8 @@
    "lsp": "Russian Space Forces",
    "name": "Angara 1.2 | Kosmos (Unknown Payload)",
    "net_first": "2026-08-31T00:00:00Z",
-   "net_last": "2026-08-31T00:00:00Z",
-   "orbit": "Unknown",
+   "net_last": "2026-12-11T13:30:00Z",
+   "orbit": "Sun-Synchronous Orbit",
    "pad": "35/1",
    "pred": {
     "az_measured": 16.6,
@@ -99,7 +99,7 @@
     "zones_debris": []
    },
    "rocket": "Angara 1.2",
-   "status": "To Be Determined"
+   "status": "Launch Successful"
   },
   "2026-ariane-62-metop-sg-b1": {
    "ans": null,
@@ -129,7 +129,7 @@
     "model": "v3",
     "raan_at_net": null,
     "site_ref": "Guiana Space Centre (FRA)",
-    "updated_at": "2026-12-10T18:23:17+00:00",
+    "updated_at": "2026-12-11T19:42:53+00:00",
     "warnings": [],
     "zones": [],
     "zones_debris": []
@@ -1175,7 +1175,7 @@
    "lsp": "Rocket Lab",
    "name": "Electron | BlackSky Gen-3 6",
    "net_first": "2026-09-30T00:00:00Z",
-   "net_last": "2026-12-11T13:15:00Z",
+   "net_last": "2026-12-12T12:45:00Z",
    "orbit": "Low Earth Orbit",
    "pad": "Unknown Pad",
    "pred": {
@@ -1192,7 +1192,7 @@
     "model": "v3",
     "raan_at_net": null,
     "site_ref": "Rocket Lab LC-1 (NZL)",
-    "updated_at": "2026-12-10T18:23:17+00:00",
+    "updated_at": "2026-12-11T19:42:53+00:00",
     "warnings": [],
     "zones": [],
     "zones_debris": []
@@ -1228,7 +1228,7 @@
     "model": "v3",
     "raan_at_net": null,
     "site_ref": "Rocket Lab LC-1 (NZL)",
-    "updated_at": "2026-12-10T18:23:17+00:00",
+    "updated_at": "2026-12-11T19:42:53+00:00",
     "warnings": [],
     "zones": [],
     "zones_debris": []
@@ -1307,7 +1307,7 @@
     "model": "v3",
     "raan_at_net": null,
     "site_ref": "Rocket Lab LC-1 (NZL)",
-    "updated_at": "2026-12-10T18:23:17+00:00",
+    "updated_at": "2026-12-11T19:42:53+00:00",
     "warnings": [],
     "zones": [],
     "zones_debris": []
@@ -1343,7 +1343,7 @@
     "model": "v3",
     "raan_at_net": null,
     "site_ref": "Rocket Lab LC-1 (NZL)",
-    "updated_at": "2026-12-10T18:23:17+00:00",
+    "updated_at": "2026-12-11T19:42:53+00:00",
     "warnings": [],
     "zones": [],
     "zones_debris": []
@@ -2404,7 +2404,7 @@
     "model": "v3",
     "raan_at_net": null,
     "site_ref": "Kennedy Space Center (USA)",
-    "updated_at": "2026-12-10T18:23:17+00:00",
+    "updated_at": "2026-12-11T19:42:53+00:00",
     "warnings": [],
     "zones": [],
     "zones_debris": []
@@ -3704,7 +3704,7 @@
     "model": "v3",
     "raan_at_net": null,
     "site_ref": "Kennedy Space Center (USA)",
-    "updated_at": "2026-12-10T18:23:17+00:00",
+    "updated_at": "2026-12-11T19:42:53+00:00",
     "warnings": [],
     "zones": [],
     "zones_debris": []
@@ -4353,15 +4353,15 @@
   "2026-falcon-9-block-5-nrol-53": {
    "ans": null,
    "flags": [],
-   "frozen_at": null,
+   "frozen_at": "2026-12-11T19:42:53+00:00",
    "lat": 34.632,
-   "liftoff": null,
+   "liftoff": "2026-12-11T14:00:00Z",
    "location": "Vandenberg SFB, CA, USA",
    "lon": -120.611,
    "lsp": "SpaceX",
    "name": "Falcon 9 Block 5 | NROL-53",
    "net_first": "2026-12-10T13:50:00Z",
-   "net_last": "2026-12-10T14:00:00Z",
+   "net_last": "2026-12-11T14:00:00Z",
    "orbit": "Unknown",
    "pad": "Space Launch Complex 4E",
    "pred": {
@@ -4378,9 +4378,9 @@
     "incl": 121.77,
     "incl_method": "bearing",
     "model": "v3",
-    "raan_at_net": 323.38,
+    "raan_at_net": 324.36,
     "site_ref": "Vandenberg SFB (USA)",
-    "updated_at": "2026-12-10T18:23:17+00:00",
+    "updated_at": "2026-12-11T19:42:53+00:00",
     "warnings": [
      "XII-866/26"
     ],
@@ -4484,7 +4484,7 @@
     ]
    },
    "rocket": "Falcon 9 Block 5",
-   "status": "Go for Launch"
+   "status": "Launch Successful"
   },
   "2026-falcon-9-block-5-nrol-95": {
    "ans": {
@@ -5001,7 +5001,7 @@
     "model": "v3",
     "raan_at_net": null,
     "site_ref": "Vandenberg SFB (USA)",
-    "updated_at": "2026-12-10T18:23:17+00:00",
+    "updated_at": "2026-12-11T19:42:53+00:00",
     "warnings": [],
     "zones": [],
     "zones_debris": []
@@ -5039,7 +5039,7 @@
     "model": "v3",
     "raan_at_net": null,
     "site_ref": "Vandenberg SFB (USA)",
-    "updated_at": "2026-12-10T18:23:17+00:00",
+    "updated_at": "2026-12-11T19:42:53+00:00",
     "warnings": [],
     "zones": [],
     "zones_debris": []
@@ -5075,7 +5075,7 @@
     "model": "v3",
     "raan_at_net": null,
     "site_ref": "Vandenberg SFB (USA)",
-    "updated_at": "2026-12-10T18:23:17+00:00",
+    "updated_at": "2026-12-11T19:42:53+00:00",
     "warnings": [],
     "zones": [],
     "zones_debris": []
@@ -5461,7 +5461,7 @@
     "model": "v3",
     "raan_at_net": null,
     "site_ref": "Vandenberg SFB (USA)",
-    "updated_at": "2026-12-10T18:23:17+00:00",
+    "updated_at": "2026-12-11T19:42:53+00:00",
     "warnings": [],
     "zones": [],
     "zones_debris": []
@@ -5874,7 +5874,7 @@
     "model": "v3",
     "raan_at_net": null,
     "site_ref": "Vandenberg SFB (USA)",
-    "updated_at": "2026-12-10T18:23:17+00:00",
+    "updated_at": "2026-12-11T19:42:53+00:00",
     "warnings": [],
     "zones": [],
     "zones_debris": []
@@ -8877,7 +8877,7 @@
    "lsp": "SpaceX",
    "name": "Falcon 9 Block 5 | Starlink Group 15-19",
    "net_first": "2026-12-21T20:30:00Z",
-   "net_last": "2026-12-21T20:30:00Z",
+   "net_last": "2026-12-22T20:16:00Z",
    "orbit": "Low Earth Orbit",
    "pad": "Space Launch Complex 4E",
    "pred": {
@@ -8894,7 +8894,7 @@
     "model": "v3",
     "raan_at_net": null,
     "site_ref": "Vandenberg SFB (USA)",
-    "updated_at": "2026-12-10T18:23:17+00:00",
+    "updated_at": "2026-12-11T19:42:53+00:00",
     "warnings": [],
     "zones": [],
     "zones_debris": []
@@ -9176,7 +9176,7 @@
    "lsp": "SpaceX",
    "name": "Falcon 9 Block 5 | Starlink Group 15-21",
    "net_first": "2026-11-01T05:11:00Z",
-   "net_last": "2026-12-18T21:14:00Z",
+   "net_last": "2026-12-19T16:35:00Z",
    "orbit": "Low Earth Orbit",
    "pad": "Space Launch Complex 4E",
    "pred": {
@@ -9193,7 +9193,7 @@
     "model": "v3",
     "raan_at_net": null,
     "site_ref": "Vandenberg SFB (USA)",
-    "updated_at": "2026-12-10T18:23:17+00:00",
+    "updated_at": "2026-12-11T19:42:53+00:00",
     "warnings": [],
     "zones": [],
     "zones_debris": []
@@ -14646,7 +14646,7 @@
     "model": "v3",
     "raan_at_net": null,
     "site_ref": "Cape Canaveral SFS (USA)",
-    "updated_at": "2026-12-10T18:23:17+00:00",
+    "updated_at": "2026-12-11T19:42:53+00:00",
     "warnings": [],
     "zones": [],
     "zones_debris": []
@@ -14743,27 +14743,163 @@
    "lsp": "SpaceX",
    "name": "Falcon 9 Block 5 | USSF-321",
    "net_first": "2026-12-13T00:20:00Z",
-   "net_last": "2026-12-13T00:20:00Z",
+   "net_last": "2026-12-14T00:11:00Z",
    "orbit": "Polar Orbit",
    "pad": "Space Launch Complex 4E",
    "pred": {
-    "az_measured": null,
-    "az_used": null,
+    "az_measured": 169.3,
+    "az_used": 169.3,
     "corridor": [
      153,
      240
     ],
-    "debris_warnings": [],
-    "dir": null,
-    "incl": null,
-    "incl_method": null,
+    "debris_warnings": [
+     "HYDROPAC-3642/26"
+    ],
+    "dir": "south",
+    "incl": 81.25,
+    "incl_method": "bearing",
     "model": "v3",
-    "raan_at_net": null,
+    "raan_at_net": 150.93,
     "site_ref": "Vandenberg SFB (USA)",
-    "updated_at": "2026-12-10T18:23:17+00:00",
-    "warnings": [],
-    "zones": [],
-    "zones_debris": []
+    "updated_at": "2026-12-11T19:42:53+00:00",
+    "warnings": [
+     "XII-873/26"
+    ],
+    "zones": [
+     [
+      [
+       34.46666666666667,
+       -120.35
+      ],
+      [
+       34.666666666666664,
+       -120.61666666666666
+      ],
+      [
+       34.63333333333333,
+       -120.65
+      ],
+      [
+       34.516666666666666,
+       -120.65
+      ],
+      [
+       34.333333333333336,
+       -120.63333333333334
+      ],
+      [
+       33.28333333333333,
+       -120.35
+      ],
+      [
+       33.21666666666667,
+       -120.26666666666667
+      ],
+      [
+       32.61666666666667,
+       -120.15
+      ],
+      [
+       32.016666666666666,
+       -120.03333333333333
+      ],
+      [
+       32.0,
+       -120.0
+      ],
+      [
+       32.1,
+       -120.0
+      ],
+      [
+       33.233333333333334,
+       -120.21666666666667
+      ],
+      [
+       33.96666666666667,
+       -120.23333333333333
+      ]
+     ],
+     [
+      [
+       30.616666666666667,
+       -119.75
+      ],
+      [
+       29.1,
+       -119.78333333333333
+      ],
+      [
+       28.95,
+       -119.91666666666667
+      ],
+      [
+       28.683333333333334,
+       -119.88333333333334
+      ],
+      [
+       28.3,
+       -119.38333333333334
+      ],
+      [
+       27.716666666666665,
+       -119.3
+      ],
+      [
+       27.7,
+       -119.25
+      ],
+      [
+       28.3,
+       -119.06666666666666
+      ],
+      [
+       28.65,
+       -118.71666666666667
+      ],
+      [
+       28.916666666666668,
+       -118.76666666666667
+      ],
+      [
+       29.15,
+       -119.06666666666666
+      ],
+      [
+       30.55,
+       -119.66666666666667
+      ]
+     ]
+    ],
+    "zones_debris": [
+     [
+      [
+       -27.8,
+       -136.21666666666667
+      ],
+      [
+       -27.316666666666666,
+       -133.16666666666666
+      ],
+      [
+       -43.4,
+       -129.23333333333332
+      ],
+      [
+       -59.21666666666667,
+       -122.4
+      ],
+      [
+       -59.7,
+       -127.71666666666667
+      ],
+      [
+       -43.85,
+       -133.11666666666667
+      ]
+     ]
+    ]
    },
    "rocket": "Falcon 9 Block 5",
    "status": "Go for Launch"
@@ -15036,7 +15172,141 @@
    "status": "Launch in Flight"
   },
   "2026-falcon-9-block-5-ussf-380": {
-   "ans": null,
+   "ans": {
+    "checked_at": "2026-12-11T19:42:53+00:00",
+    "cospar": "2026-272",
+    "d_incl": null,
+    "d_raan": null,
+    "identified": true,
+    "incl": 70.01,
+    "incl_spread": 0.06,
+    "n_objects": 23,
+    "objects": [
+     {
+      "incl": "70.00",
+      "intldes": "2026-272Y",
+      "name": "USA 842",
+      "norad": "101550"
+     },
+     {
+      "incl": "70.02",
+      "intldes": "2026-272X",
+      "name": "USA 841",
+      "norad": "101549"
+     },
+     {
+      "incl": "70.03",
+      "intldes": "2026-272W",
+      "name": "USA 840",
+      "norad": "101548"
+     },
+     {
+      "incl": "70.02",
+      "intldes": "2026-272V",
+      "name": "USA 839",
+      "norad": "101547"
+     },
+     {
+      "incl": "70.01",
+      "intldes": "2026-272U",
+      "name": "USA 838",
+      "norad": "101546"
+     },
+     {
+      "incl": "70.01",
+      "intldes": "2026-272T",
+      "name": "USA 837",
+      "norad": "101545"
+     },
+     {
+      "incl": "70.01",
+      "intldes": "2026-272S",
+      "name": "USA 836",
+      "norad": "101544"
+     },
+     {
+      "incl": "70.00",
+      "intldes": "2026-272R",
+      "name": "USA 835",
+      "norad": "101543"
+     },
+     {
+      "incl": "70.00",
+      "intldes": "2026-272Q",
+      "name": "USA 834",
+      "norad": "101542"
+     },
+     {
+      "incl": "69.99",
+      "intldes": "2026-272P",
+      "name": "USA 833",
+      "norad": "101541"
+     },
+     {
+      "incl": "70.02",
+      "intldes": "2026-272N",
+      "name": "USA 832",
+      "norad": "101540"
+     },
+     {
+      "incl": "70.02",
+      "intldes": "2026-272M",
+      "name": "USA 831",
+      "norad": "101539"
+     },
+     {
+      "incl": "69.97",
+      "intldes": "2026-272L",
+      "name": "USA 830",
+      "norad": "101538"
+     },
+     {
+      "incl": "70.03",
+      "intldes": "2026-272K",
+      "name": "USA 829",
+      "norad": "101537"
+     },
+     {
+      "incl": "69.98",
+      "intldes": "2026-272J",
+      "name": "USA 828",
+      "norad": "101536"
+     },
+     {
+      "incl": "70.00",
+      "intldes": "2026-272H",
+      "name": "USA 827",
+      "norad": "101535"
+     },
+     {
+      "incl": "70.01",
+      "intldes": "2026-272G",
+      "name": "USA 826",
+      "norad": "101534"
+     },
+     {
+      "incl": "70.02",
+      "intldes": "2026-272F",
+      "name": "USA 825",
+      "norad": "101533"
+     },
+     {
+      "incl": "70.00",
+      "intldes": "2026-272E",
+      "name": "USA 824",
+      "norad": "101532"
+     },
+     {
+      "incl": "70.01",
+      "intldes": "2026-272D",
+      "name": "USA 823",
+      "norad": "101531"
+     }
+    ],
+    "raan": null,
+    "raan_epoch": null,
+    "raan_pred": null
+   },
    "flags": [
     "no-navwarn",
     "ambiguous-cospar"
@@ -15852,7 +16122,7 @@
    "lsp": "SpaceX",
    "name": "Falcon 9 Block 5 | USSF-xxx (\"R-8\")",
    "net_first": "2026-12-16T02:35:00Z",
-   "net_last": "2026-12-16T02:35:00Z",
+   "net_last": "2026-12-17T02:21:00Z",
    "orbit": "Low Earth Orbit",
    "pad": "Space Launch Complex 4E",
    "pred": {
@@ -15869,7 +16139,7 @@
     "model": "v3",
     "raan_at_net": null,
     "site_ref": "Vandenberg SFB (USA)",
-    "updated_at": "2026-12-10T18:23:17+00:00",
+    "updated_at": "2026-12-11T19:42:53+00:00",
     "warnings": [],
     "zones": [],
     "zones_debris": []
@@ -16478,7 +16748,7 @@
     "model": "v3",
     "raan_at_net": null,
     "site_ref": null,
-    "updated_at": "2026-12-10T18:23:17+00:00",
+    "updated_at": "2026-12-11T19:42:53+00:00",
     "warnings": [],
     "zones": [],
     "zones_debris": []
@@ -17145,7 +17415,7 @@
     "model": "v3",
     "raan_at_net": null,
     "site_ref": "Rocket Lab LC-2 , LC-3 (USA)",
-    "updated_at": "2026-12-10T18:23:17+00:00",
+    "updated_at": "2026-12-11T19:42:53+00:00",
     "warnings": [],
     "zones": [],
     "zones_debris": []
@@ -17256,7 +17526,7 @@
     "model": "v3",
     "raan_at_net": null,
     "site_ref": "Rocket Lab LC-2 , LC-3 (USA)",
-    "updated_at": "2026-12-10T18:23:17+00:00",
+    "updated_at": "2026-12-11T19:42:53+00:00",
     "warnings": [],
     "zones": [],
     "zones_debris": []
@@ -17292,7 +17562,7 @@
     "model": "v3",
     "raan_at_net": null,
     "site_ref": "Rocket Lab LC-2 , LC-3 (USA)",
-    "updated_at": "2026-12-10T18:23:17+00:00",
+    "updated_at": "2026-12-11T19:42:53+00:00",
     "warnings": [],
     "zones": [],
     "zones_debris": []
@@ -17328,7 +17598,7 @@
     "model": "v3",
     "raan_at_net": null,
     "site_ref": "海南商業宇宙発射場 (CHN)",
-    "updated_at": "2026-12-10T18:23:17+00:00",
+    "updated_at": "2026-12-11T19:42:53+00:00",
     "warnings": [],
     "zones": [],
     "zones_debris": []
@@ -17791,7 +18061,7 @@
    "lsp": "CAS Space",
    "name": "Kinetica 1 | Unknown Payload",
    "net_first": "2026-11-29T01:00:00Z",
-   "net_last": "2026-12-01T01:45:00Z",
+   "net_last": "2026-12-15T03:15:00Z",
    "orbit": "Unknown",
    "pad": "South China Sea (launch location 3)",
    "pred": {
@@ -18187,7 +18457,7 @@
     "model": "v3",
     "raan_at_net": null,
     "site_ref": "中国文昌航天発射場 (CHN)",
-    "updated_at": "2026-12-10T18:23:17+00:00",
+    "updated_at": "2026-12-11T19:42:53+00:00",
     "warnings": [],
     "zones": [],
     "zones_debris": []
@@ -18803,7 +19073,7 @@
     "model": "v3",
     "raan_at_net": null,
     "site_ref": "海南商業宇宙発射場 (CHN)",
-    "updated_at": "2026-12-10T18:23:17+00:00",
+    "updated_at": "2026-12-11T19:42:53+00:00",
     "warnings": [],
     "zones": [],
     "zones_debris": []
@@ -18839,7 +19109,7 @@
     "model": "v3",
     "raan_at_net": null,
     "site_ref": "酒泉衛星発射センター (CHN)",
-    "updated_at": "2026-12-10T18:23:17+00:00",
+    "updated_at": "2026-12-11T19:42:53+00:00",
     "warnings": [],
     "zones": [],
     "zones_debris": []
@@ -19396,12 +19666,53 @@
    "rocket": "Long March 3B/E",
    "status": "Launch Successful"
   },
+  "2026-long-march-4b-gaofen-7-02": {
+   "ans": null,
+   "flags": [
+    "no-navwarn"
+   ],
+   "frozen_at": "2026-12-11T19:42:53+00:00",
+   "lat": 38.863128,
+   "liftoff": "2026-12-11T03:11:00Z",
+   "location": "Taiyuan Satellite Launch Center, People's Republic of China",
+   "lon": 111.589567,
+   "lsp": "China Aerospace Science and Technology Corporation",
+   "name": "Long March 4B | Gaofen 7-02",
+   "net_first": "2026-12-11T03:11:00Z",
+   "net_last": "2026-12-11T03:11:00Z",
+   "orbit": "Sun-Synchronous Orbit",
+   "pad": "Launch Complex 9",
+   "pred": {
+    "az_measured": null,
+    "az_used": null,
+    "corridor": [
+     160,
+     200
+    ],
+    "debris_warnings": [],
+    "dir": null,
+    "incl": null,
+    "incl_method": null,
+    "model": "v3",
+    "raan_at_net": null,
+    "site_ref": "太原衛星発射センター (CHN)",
+    "updated_at": "2026-12-11T19:42:53+00:00",
+    "warnings": [],
+    "zones": [],
+    "zones_debris": []
+   },
+   "rocket": "Long March 4B",
+   "status": "Launch Successful"
+  },
   "2026-long-march-4b-unknown-payload": {
    "ans": null,
-   "flags": [],
-   "frozen_at": null,
+   "flags": [
+    "vanished-before-status",
+    "no-navwarn"
+   ],
+   "frozen_at": "2026-12-11T19:42:53+00:00",
    "lat": 40.960482,
-   "liftoff": null,
+   "liftoff": "2026-12-11T03:10:00Z",
    "location": "Jiuquan Satellite Launch Center, People's Republic of China",
    "lon": 100.298059,
    "lsp": "China Aerospace Science and Technology Corporation",
@@ -19624,9 +19935,66 @@
    "status": "Launch Successful"
   },
   "2026-long-march-4b-yaogan-56-22-to-27": {
-   "ans": null,
+   "ans": {
+    "checked_at": "2026-12-11T19:42:53+00:00",
+    "cospar": "2026-279",
+    "d_incl": null,
+    "d_raan": null,
+    "identified": true,
+    "incl": 45.0,
+    "incl_spread": 0.0,
+    "n_objects": 7,
+    "objects": [
+     {
+      "incl": "45.10",
+      "intldes": "2026-279G",
+      "name": "CZ-4B R/B",
+      "norad": "101643"
+     },
+     {
+      "incl": "45.00",
+      "intldes": "2026-279F",
+      "name": "YAOGAN-56 27",
+      "norad": "101642"
+     },
+     {
+      "incl": "45.00",
+      "intldes": "2026-279E",
+      "name": "YAOGAN-56 26",
+      "norad": "101641"
+     },
+     {
+      "incl": "45.00",
+      "intldes": "2026-279D",
+      "name": "YAOGAN-56 25",
+      "norad": "101640"
+     },
+     {
+      "incl": "45.00",
+      "intldes": "2026-279C",
+      "name": "YAOGAN-56 24",
+      "norad": "101639"
+     },
+     {
+      "incl": "45.00",
+      "intldes": "2026-279B",
+      "name": "YAOGAN-56 23",
+      "norad": "101638"
+     },
+     {
+      "incl": "45.00",
+      "intldes": "2026-279A",
+      "name": "YAOGAN-56 22",
+      "norad": "101637"
+     }
+    ],
+    "raan": 54.473,
+    "raan_epoch": 50.562,
+    "raan_pred": null
+   },
    "flags": [
-    "no-navwarn"
+    "no-navwarn",
+    "early-tle"
    ],
    "frozen_at": "2026-12-10T18:23:17+00:00",
    "lat": 40.960482,
@@ -20880,7 +21248,7 @@
     "model": "v3",
     "raan_at_net": null,
     "site_ref": "海南商業宇宙発射場 (CHN)",
-    "updated_at": "2026-12-10T18:23:17+00:00",
+    "updated_at": "2026-12-11T19:42:53+00:00",
     "warnings": [],
     "zones": [],
     "zones_debris": []
@@ -21167,7 +21535,7 @@
     "model": "v3",
     "raan_at_net": null,
     "site_ref": null,
-    "updated_at": "2026-12-10T18:23:17+00:00",
+    "updated_at": "2026-12-11T19:42:53+00:00",
     "warnings": [],
     "zones": [],
     "zones_debris": []
@@ -21203,7 +21571,7 @@
     "model": "v3",
     "raan_at_net": null,
     "site_ref": null,
-    "updated_at": "2026-12-10T18:23:17+00:00",
+    "updated_at": "2026-12-11T19:42:53+00:00",
     "warnings": [],
     "zones": [],
     "zones_debris": []
@@ -22988,7 +23356,7 @@
     "model": "v3",
     "raan_at_net": null,
     "site_ref": "Starbase (USA)",
-    "updated_at": "2026-12-10T18:23:17+00:00",
+    "updated_at": "2026-12-11T19:42:53+00:00",
     "warnings": [],
     "zones": [],
     "zones_debris": []
@@ -23024,7 +23392,7 @@
     "model": "v3",
     "raan_at_net": null,
     "site_ref": null,
-    "updated_at": "2026-12-10T18:23:17+00:00",
+    "updated_at": "2026-12-11T19:42:53+00:00",
     "warnings": [],
     "zones": [],
     "zones_debris": []
@@ -23060,7 +23428,7 @@
     "model": "v3",
     "raan_at_net": null,
     "site_ref": "Guiana Space Centre (FRA)",
-    "updated_at": "2026-12-10T18:23:17+00:00",
+    "updated_at": "2026-12-11T19:42:53+00:00",
     "warnings": [],
     "zones": [],
     "zones_debris": []
@@ -23309,7 +23677,7 @@
     "model": "v3",
     "raan_at_net": null,
     "site_ref": "Satish Dhawan Space Centre (IND)",
-    "updated_at": "2026-12-10T18:23:17+00:00",
+    "updated_at": "2026-12-11T19:42:53+00:00",
     "warnings": [],
     "zones": [],
     "zones_debris": []
