@@ -57,17 +57,17 @@
   },
   "Falcon 9 Block 5 @ Vandenberg SFB (USA)": {
    "incl": {
-    "mae": 11.958,
-    "mean": -7.834,
-    "n": 21,
-    "sd": 17.67
+    "mae": 12.03,
+    "mean": -8.265,
+    "n": 23,
+    "sd": 17.275
    },
-   "n": 26,
+   "n": 29,
    "raan": {
-    "mae": 25.916,
-    "mean": 11.38,
-    "n": 17,
-    "sd": 45.938
+    "mae": 28.233,
+    "mean": 15.227,
+    "n": 19,
+    "sd": 47.253
    }
   },
   "Gravity-1 @ Haiyang Oriental Spaceport": {
@@ -148,6 +148,11 @@
   "Long March 2F/G @ 酒泉衛星発射センター (CHN)": {
    "incl": null,
    "n": 1,
+   "raan": null
+  },
+  "Long March 4B @ 太原衛星発射センター (CHN)": {
+   "incl": null,
+   "n": 2,
    "raan": null
   },
   "Long March 4B @ 酒泉衛星発射センター (CHN)": {
@@ -249,18 +254,18 @@
  "model": "v3",
  "total": {
   "incl": {
-   "mae": 8.867,
-   "mean": -2.813,
-   "n": 40,
-   "sd": 15.93
+   "mae": 9.054,
+   "mean": -3.289,
+   "n": 42,
+   "sd": 15.888
   },
-  "n": 99,
+  "n": 104,
   "raan": {
-   "mae": 29.239,
-   "mean": -1.799,
-   "n": 35,
-   "sd": 58.429
+   "mae": 30.25,
+   "mean": 0.889,
+   "n": 37,
+   "sd": 58.892
   }
  },
- "updated_at": "2026-12-11T19:42:56+00:00"
+ "updated_at": "2026-12-12T18:23:19+00:00"
 }
