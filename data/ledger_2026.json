@@ -129,7 +129,7 @@
     "model": "v3",
     "raan_at_net": null,
     "site_ref": "Guiana Space Centre (FRA)",
-    "updated_at": "2026-12-14T19:27:51+00:00",
+    "updated_at": "2026-12-15T23:16:51+00:00",
     "warnings": [],
     "zones": [],
     "zones_debris": []
@@ -1292,7 +1292,7 @@
     "model": "v3",
     "raan_at_net": null,
     "site_ref": "Rocket Lab LC-1 (NZL)",
-    "updated_at": "2026-12-14T19:27:51+00:00",
+    "updated_at": "2026-12-15T23:16:51+00:00",
     "warnings": [],
     "zones": [],
     "zones_debris": []
@@ -1407,7 +1407,7 @@
     "model": "v3",
     "raan_at_net": null,
     "site_ref": "Rocket Lab LC-1 (NZL)",
-    "updated_at": "2026-12-14T19:27:51+00:00",
+    "updated_at": "2026-12-15T23:16:51+00:00",
     "warnings": [],
     "zones": [],
     "zones_debris": []
@@ -2468,7 +2468,7 @@
     "model": "v3",
     "raan_at_net": null,
     "site_ref": "Kennedy Space Center (USA)",
-    "updated_at": "2026-12-14T19:27:51+00:00",
+    "updated_at": "2026-12-15T23:16:51+00:00",
     "warnings": [],
     "zones": [],
     "zones_debris": []
@@ -3768,7 +3768,7 @@
     "model": "v3",
     "raan_at_net": null,
     "site_ref": "Kennedy Space Center (USA)",
-    "updated_at": "2026-12-14T19:27:51+00:00",
+    "updated_at": "2026-12-15T23:16:51+00:00",
     "warnings": [],
     "zones": [],
     "zones_debris": []
@@ -5362,7 +5362,7 @@
     "model": "v3",
     "raan_at_net": null,
     "site_ref": "Vandenberg SFB (USA)",
-    "updated_at": "2026-12-14T19:27:51+00:00",
+    "updated_at": "2026-12-15T23:16:51+00:00",
     "warnings": [],
     "zones": [],
     "zones_debris": []
@@ -5400,7 +5400,7 @@
     "model": "v3",
     "raan_at_net": null,
     "site_ref": "Vandenberg SFB (USA)",
-    "updated_at": "2026-12-14T19:27:51+00:00",
+    "updated_at": "2026-12-15T23:16:51+00:00",
     "warnings": [],
     "zones": [],
     "zones_debris": []
@@ -5436,7 +5436,7 @@
     "model": "v3",
     "raan_at_net": null,
     "site_ref": "Vandenberg SFB (USA)",
-    "updated_at": "2026-12-14T19:27:51+00:00",
+    "updated_at": "2026-12-15T23:16:51+00:00",
     "warnings": [],
     "zones": [],
     "zones_debris": []
@@ -5822,7 +5822,7 @@
     "model": "v3",
     "raan_at_net": null,
     "site_ref": "Vandenberg SFB (USA)",
-    "updated_at": "2026-12-14T19:27:51+00:00",
+    "updated_at": "2026-12-15T23:16:51+00:00",
     "warnings": [],
     "zones": [],
     "zones_debris": []
@@ -6235,7 +6235,7 @@
     "model": "v3",
     "raan_at_net": null,
     "site_ref": "Vandenberg SFB (USA)",
-    "updated_at": "2026-12-14T19:27:51+00:00",
+    "updated_at": "2026-12-15T23:16:51+00:00",
     "warnings": [],
     "zones": [],
     "zones_debris": []
@@ -9255,7 +9255,7 @@
     "model": "v3",
     "raan_at_net": null,
     "site_ref": "Vandenberg SFB (USA)",
-    "updated_at": "2026-12-14T19:27:51+00:00",
+    "updated_at": "2026-12-15T23:16:51+00:00",
     "warnings": [],
     "zones": [],
     "zones_debris": []
@@ -9554,7 +9554,7 @@
     "model": "v3",
     "raan_at_net": null,
     "site_ref": "Vandenberg SFB (USA)",
-    "updated_at": "2026-12-14T19:27:51+00:00",
+    "updated_at": "2026-12-15T23:16:51+00:00",
     "warnings": [],
     "zones": [],
     "zones_debris": []
@@ -15007,7 +15007,7 @@
     "model": "v3",
     "raan_at_net": null,
     "site_ref": "Cape Canaveral SFS (USA)",
-    "updated_at": "2026-12-14T19:27:51+00:00",
+    "updated_at": "2026-12-15T23:16:51+00:00",
     "warnings": [],
     "zones": [],
     "zones_debris": []
@@ -16328,7 +16328,7 @@
     "model": "v3",
     "raan_at_net": null,
     "site_ref": "Vandenberg SFB (USA)",
-    "updated_at": "2026-12-14T19:27:51+00:00",
+    "updated_at": "2026-12-15T23:16:51+00:00",
     "warnings": [],
     "zones": [],
     "zones_debris": []
@@ -17111,7 +17111,7 @@
     "model": "v3",
     "raan_at_net": null,
     "site_ref": null,
-    "updated_at": "2026-12-14T19:27:51+00:00",
+    "updated_at": "2026-12-15T23:16:51+00:00",
     "warnings": [],
     "zones": [],
     "zones_debris": []
@@ -17761,7 +17761,7 @@
    "lsp": "Rocket Lab",
    "name": "HASTE | Blizzard",
    "net_first": "2026-12-14T17:30:00Z",
-   "net_last": "2026-12-15T17:30:00Z",
+   "net_last": "2026-12-16T17:30:00Z",
    "orbit": "Suborbital",
    "pad": "Rocket Lab Launch Complex 2 (Launch Area 0 C)",
    "pred": {
@@ -17776,9 +17776,9 @@
     "incl": 49.31,
     "incl_method": "bearing",
     "model": "v3",
-    "raan_at_net": 229.51,
+    "raan_at_net": 230.49,
     "site_ref": "Rocket Lab LC-2 , LC-3 (USA)",
-    "updated_at": "2026-12-14T19:27:51+00:00",
+    "updated_at": "2026-12-15T23:16:51+00:00",
     "warnings": [
      "IV-1194/26"
     ],
@@ -17916,7 +17916,7 @@
     "model": "v3",
     "raan_at_net": null,
     "site_ref": "Rocket Lab LC-2 , LC-3 (USA)",
-    "updated_at": "2026-12-14T19:27:51+00:00",
+    "updated_at": "2026-12-15T23:16:51+00:00",
     "warnings": [],
     "zones": [],
     "zones_debris": []
@@ -17952,7 +17952,7 @@
     "model": "v3",
     "raan_at_net": null,
     "site_ref": "Rocket Lab LC-2 , LC-3 (USA)",
-    "updated_at": "2026-12-14T19:27:51+00:00",
+    "updated_at": "2026-12-15T23:16:51+00:00",
     "warnings": [],
     "zones": [],
     "zones_debris": []
@@ -17988,7 +17988,7 @@
     "model": "v3",
     "raan_at_net": null,
     "site_ref": "海南商業宇宙発射場 (CHN)",
-    "updated_at": "2026-12-14T19:27:51+00:00",
+    "updated_at": "2026-12-15T23:16:51+00:00",
     "warnings": [],
     "zones": [],
     "zones_debris": []
@@ -18847,7 +18847,7 @@
     "model": "v3",
     "raan_at_net": null,
     "site_ref": "中国文昌航天発射場 (CHN)",
-    "updated_at": "2026-12-14T19:27:51+00:00",
+    "updated_at": "2026-12-15T23:16:51+00:00",
     "warnings": [],
     "zones": [],
     "zones_debris": []
@@ -19436,9 +19436,66 @@
    "status": "Launch Successful"
   },
   "2026-long-march-12-satnet-leo-group-tbd": {
-   "ans": null,
+   "ans": {
+    "checked_at": "2026-12-15T23:16:51+00:00",
+    "cospar": "2026-284",
+    "d_incl": null,
+    "d_raan": null,
+    "identified": true,
+    "incl": 50.01,
+    "incl_spread": 0.33,
+    "n_objects": 7,
+    "objects": [
+     {
+      "incl": "49.99",
+      "intldes": "2026-284K",
+      "name": "OBJECT K",
+      "norad": "101677"
+     },
+     {
+      "incl": "50.01",
+      "intldes": "2026-284F",
+      "name": "OBJECT F",
+      "norad": "101673"
+     },
+     {
+      "incl": "50.02",
+      "intldes": "2026-284E",
+      "name": "OBJECT E",
+      "norad": "101672"
+     },
+     {
+      "incl": "50.32",
+      "intldes": "2026-284D",
+      "name": "OBJECT D",
+      "norad": "101671"
+     },
+     {
+      "incl": "50.01",
+      "intldes": "2026-284C",
+      "name": "OBJECT C",
+      "norad": "101670"
+     },
+     {
+      "incl": "50.00",
+      "intldes": "2026-284B",
+      "name": "OBJECT B",
+      "norad": "101669"
+     },
+     {
+      "incl": "50.00",
+      "intldes": "2026-284A",
+      "name": "OBJECT A",
+      "norad": "101668"
+     }
+    ],
+    "raan": 143.603,
+    "raan_epoch": 140.785,
+    "raan_pred": null
+   },
    "flags": [
-    "no-navwarn"
+    "no-navwarn",
+    "early-tle"
    ],
    "frozen_at": "2026-12-14T19:27:51+00:00",
    "lat": 19.59755,
@@ -19501,7 +19558,7 @@
     "model": "v3",
     "raan_at_net": null,
     "site_ref": "酒泉衛星発射センター (CHN)",
-    "updated_at": "2026-12-14T19:27:51+00:00",
+    "updated_at": "2026-12-15T23:16:51+00:00",
     "warnings": [],
     "zones": [],
     "zones_debris": []
@@ -20773,6 +20830,42 @@
    "rocket": "Long March 6A",
    "status": "Launch Successful"
   },
+  "2026-long-march-6a-unknown-payload": {
+   "ans": null,
+   "flags": [],
+   "frozen_at": null,
+   "lat": 38.8583,
+   "liftoff": null,
+   "location": "Taiyuan Satellite Launch Center, People's Republic of China",
+   "lon": 111.5802,
+   "lsp": "China Aerospace Science and Technology Corporation",
+   "name": "Long March 6A | Unknown Payload",
+   "net_first": "2026-12-18T17:10:00Z",
+   "net_last": "2026-12-18T17:10:00Z",
+   "orbit": "Unknown",
+   "pad": "Launch Complex 9A",
+   "pred": {
+    "az_measured": null,
+    "az_used": null,
+    "corridor": [
+     160,
+     200
+    ],
+    "debris_warnings": [],
+    "dir": null,
+    "incl": null,
+    "incl_method": null,
+    "model": "v3",
+    "raan_at_net": null,
+    "site_ref": "太原衛星発射センター (CHN)",
+    "updated_at": "2026-12-15T23:16:51+00:00",
+    "warnings": [],
+    "zones": [],
+    "zones_debris": []
+   },
+   "rocket": "Long March 6A",
+   "status": "Go for Launch"
+  },
   "2026-long-march-6a-yaogan-40-group-04": {
    "ans": {
     "checked_at": "2026-11-09T11:40:22+00:00",
@@ -21694,7 +21787,7 @@
     "model": "v3",
     "raan_at_net": null,
     "site_ref": "海南商業宇宙発射場 (CHN)",
-    "updated_at": "2026-12-14T19:27:51+00:00",
+    "updated_at": "2026-12-15T23:16:51+00:00",
     "warnings": [],
     "zones": [],
     "zones_debris": []
@@ -21981,7 +22074,7 @@
     "model": "v3",
     "raan_at_net": null,
     "site_ref": null,
-    "updated_at": "2026-12-14T19:27:51+00:00",
+    "updated_at": "2026-12-15T23:16:51+00:00",
     "warnings": [],
     "zones": [],
     "zones_debris": []
@@ -22017,7 +22110,7 @@
     "model": "v3",
     "raan_at_net": null,
     "site_ref": null,
-    "updated_at": "2026-12-14T19:27:51+00:00",
+    "updated_at": "2026-12-15T23:16:51+00:00",
     "warnings": [],
     "zones": [],
     "zones_debris": []
@@ -23785,7 +23878,7 @@
    "lsp": "SpaceX",
    "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
    "net_first": "2026-12-31T00:00:00Z",
-   "net_last": "2026-12-31T00:00:00Z",
+   "net_last": "2026-12-20T21:00:00Z",
    "orbit": "Low Earth Orbit",
    "pad": "Orbital Launch Pad 2",
    "pred": {
@@ -23802,13 +23895,13 @@
     "model": "v3",
     "raan_at_net": null,
     "site_ref": "Starbase (USA)",
-    "updated_at": "2026-12-14T19:27:51+00:00",
+    "updated_at": "2026-12-15T23:16:51+00:00",
     "warnings": [],
     "zones": [],
     "zones_debris": []
    },
    "rocket": "Starship V3",
-   "status": "To Be Determined"
+   "status": "To Be Confirmed"
   },
   "2026-themis-demonstrator-t1h-1": {
    "ans": null,
@@ -23857,8 +23950,8 @@
    "lsp": "Avio S.p.A",
    "name": "Vega-C | IRIDE 1",
    "net_first": "2026-12-23T00:00:00Z",
-   "net_last": "2026-12-23T00:00:00Z",
-   "orbit": "Sun-Synchronous Orbit",
+   "net_last": "2026-12-23T09:44:25Z",
+   "orbit": "Low Earth Orbit",
    "pad": "Ariane Launch Area 1 (ELV)",
    "pred": {
     "az_measured": null,
@@ -23874,13 +23967,13 @@
     "model": "v3",
     "raan_at_net": null,
     "site_ref": "Guiana Space Centre (FRA)",
-    "updated_at": "2026-12-14T19:27:51+00:00",
+    "updated_at": "2026-12-15T23:16:51+00:00",
     "warnings": [],
     "zones": [],
     "zones_debris": []
    },
    "rocket": "Vega-C",
-   "status": "To Be Determined"
+   "status": "Go for Launch"
   },
   "2026-vega-c-sentinel-3c-flex": {
    "ans": {
@@ -24123,7 +24216,7 @@
     "model": "v3",
     "raan_at_net": null,
     "site_ref": "Satish Dhawan Space Centre (IND)",
-    "updated_at": "2026-12-14T19:27:51+00:00",
+    "updated_at": "2026-12-15T23:16:51+00:00",
     "warnings": [],
     "zones": [],
     "zones_debris": []
