@@ -97,7 +97,7 @@
   },
   "Kinetica 1 @ Haiyang Oriental Spaceport": {
    "incl": null,
-   "n": 2,
+   "n": 3,
    "raan": null
   },
   "Kinetica 1 @ 酒泉衛星発射センター (CHN)": {
@@ -259,7 +259,7 @@
    "n": 42,
    "sd": 15.888
   },
-  "n": 105,
+  "n": 106,
   "raan": {
    "mae": 30.25,
    "mean": 0.889,
@@ -267,5 +267,5 @@
    "sd": 58.892
   }
  },
- "updated_at": "2026-12-16T14:29:28+00:00"
+ "updated_at": "2026-12-17T09:57:34+00:00"
 }
