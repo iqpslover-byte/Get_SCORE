@@ -112,7 +112,7 @@
    "lsp": "Arianespace",
    "name": "Ariane 62 | Metop-SG B1",
    "net_first": "2026-12-18T00:36:00Z",
-   "net_last": "2026-12-19T00:37:05Z",
+   "net_last": "2026-12-20T00:36:00Z",
    "orbit": "Sun-Synchronous Orbit",
    "pad": "Ariane Launch Area 4",
    "pred": {
@@ -127,9 +127,9 @@
     "incl": 34.02,
     "incl_method": "bearing",
     "model": "v3",
-    "raan_at_net": 36.29,
+    "raan_at_net": 37.0,
     "site_ref": "Guiana Space Centre (FRA)",
-    "updated_at": "2026-12-18T09:43:49+00:00",
+    "updated_at": "2026-12-19T09:19:22+00:00",
     "warnings": [
      "IV-2010/26",
      "HYDROPAC-3682/26"
@@ -211,7 +211,7 @@
     "zones_debris": []
    },
    "rocket": "Ariane 62",
-   "status": "To Be Confirmed"
+   "status": "Go for Launch"
   },
   "2026-ariane-62-mtg-i2": {
    "ans": {
@@ -1370,7 +1370,7 @@
     "model": "v3",
     "raan_at_net": null,
     "site_ref": "Rocket Lab LC-1 (NZL)",
-    "updated_at": "2026-12-18T09:43:49+00:00",
+    "updated_at": "2026-12-19T09:19:22+00:00",
     "warnings": [],
     "zones": [],
     "zones_debris": []
@@ -1468,7 +1468,7 @@
    "lsp": "Rocket Lab",
    "name": "Electron | LOXSAT 1",
    "net_first": "2026-09-30T00:00:00Z",
-   "net_last": "2026-12-22T01:45:00Z",
+   "net_last": "2026-12-31T00:00:00Z",
    "orbit": "Low Earth Orbit",
    "pad": "Unknown Pad",
    "pred": {
@@ -1485,13 +1485,13 @@
     "model": "v3",
     "raan_at_net": null,
     "site_ref": "Rocket Lab LC-1 (NZL)",
-    "updated_at": "2026-12-18T09:43:49+00:00",
+    "updated_at": "2026-12-19T09:19:22+00:00",
     "warnings": [],
     "zones": [],
     "zones_debris": []
    },
    "rocket": "Electron",
-   "status": "Go for Launch"
+   "status": "To Be Determined"
   },
   "2026-electron-night-owls-never-sleep-strix-launch-14": {
    "ans": {
@@ -2548,7 +2548,7 @@
     "model": "v3",
     "raan_at_net": 116.42,
     "site_ref": "Kennedy Space Center (USA)",
-    "updated_at": "2026-12-18T09:43:49+00:00",
+    "updated_at": "2026-12-19T09:19:22+00:00",
     "warnings": [
      "IV-2016/26"
     ],
@@ -9412,7 +9412,7 @@
    "lsp": "SpaceX",
    "name": "Falcon 9 Block 5 | Starlink Group 15-19",
    "net_first": "2026-12-21T20:30:00Z",
-   "net_last": "2026-12-22T20:16:00Z",
+   "net_last": "2026-12-23T20:02:00Z",
    "orbit": "Low Earth Orbit",
    "pad": "Space Launch Complex 4E",
    "pred": {
@@ -9429,9 +9429,9 @@
     "incl": 69.43,
     "incl_method": "bearing",
     "model": "v3",
-    "raan_at_net": 109.81,
+    "raan_at_net": 107.29,
     "site_ref": "Vandenberg SFB (USA)",
-    "updated_at": "2026-12-18T09:43:49+00:00",
+    "updated_at": "2026-12-19T09:19:22+00:00",
     "warnings": [
      "XII-898/26"
     ],
@@ -9880,7 +9880,7 @@
     "model": "v3",
     "raan_at_net": 115.11,
     "site_ref": "Vandenberg SFB (USA)",
-    "updated_at": "2026-12-18T09:43:49+00:00",
+    "updated_at": "2026-12-19T09:19:22+00:00",
     "warnings": [
      "XII-887/26"
     ],
@@ -16961,6 +16961,42 @@
    "rocket": "Falcon 9 Block 5",
    "status": "Launch in Flight"
   },
+  "2026-falcon-9-block-5-ussf-494": {
+   "ans": null,
+   "flags": [],
+   "frozen_at": null,
+   "lat": 34.632,
+   "liftoff": null,
+   "location": "Vandenberg SFB, CA, USA",
+   "lon": -120.611,
+   "lsp": "SpaceX",
+   "name": "Falcon 9 Block 5 | USSF-494",
+   "net_first": "2026-12-28T01:48:00Z",
+   "net_last": "2026-12-28T01:48:00Z",
+   "orbit": "Low Earth Orbit",
+   "pad": "Space Launch Complex 4E",
+   "pred": {
+    "az_measured": null,
+    "az_used": null,
+    "corridor": [
+     153,
+     240
+    ],
+    "debris_warnings": [],
+    "dir": null,
+    "incl": null,
+    "incl_method": null,
+    "model": "v3",
+    "raan_at_net": null,
+    "site_ref": "Vandenberg SFB (USA)",
+    "updated_at": "2026-12-19T09:19:22+00:00",
+    "warnings": [],
+    "zones": [],
+    "zones_debris": []
+   },
+   "rocket": "Falcon 9 Block 5",
+   "status": "Go for Launch"
+  },
   "2026-falcon-9-block-5-ussf-627": {
    "ans": {
     "checked_at": "2026-11-21T11:12:57+00:00",
@@ -20277,7 +20313,7 @@
     "model": "v3",
     "raan_at_net": null,
     "site_ref": "酒泉衛星発射センター (CHN)",
-    "updated_at": "2026-12-18T09:43:49+00:00",
+    "updated_at": "2026-12-19T09:19:22+00:00",
     "warnings": [],
     "zones": [],
     "zones_debris": []
@@ -21549,42 +21585,6 @@
    "rocket": "Long March 6A",
    "status": "Launch Successful"
   },
-  "2026-long-march-6a-unknown-payload": {
-   "ans": null,
-   "flags": [],
-   "frozen_at": null,
-   "lat": 38.8583,
-   "liftoff": null,
-   "location": "Taiyuan Satellite Launch Center, People's Republic of China",
-   "lon": 111.5802,
-   "lsp": "China Aerospace Science and Technology Corporation",
-   "name": "Long March 6A | Unknown Payload",
-   "net_first": "2026-12-18T17:10:00Z",
-   "net_last": "2026-12-18T17:10:00Z",
-   "orbit": "Unknown",
-   "pad": "Launch Complex 9A",
-   "pred": {
-    "az_measured": null,
-    "az_used": null,
-    "corridor": [
-     160,
-     200
-    ],
-    "debris_warnings": [],
-    "dir": null,
-    "incl": null,
-    "incl_method": null,
-    "model": "v3",
-    "raan_at_net": null,
-    "site_ref": "太原衛星発射センター (CHN)",
-    "updated_at": "2026-12-18T09:43:49+00:00",
-    "warnings": [],
-    "zones": [],
-    "zones_debris": []
-   },
-   "rocket": "Long March 6A",
-   "status": "Go for Launch"
-  },
   "2026-long-march-6a-yaogan-40-group-04": {
    "ans": {
     "checked_at": "2026-11-09T11:40:22+00:00",
@@ -21739,6 +21739,45 @@
     "raan_at_net": null,
     "site_ref": "太原衛星発射センター (CHN)",
     "updated_at": "2026-11-28T11:53:35+00:00",
+    "warnings": [],
+    "zones": [],
+    "zones_debris": []
+   },
+   "rocket": "Long March 6A",
+   "status": "Launch Successful"
+  },
+  "2026-long-march-6a-yaogan-50-05": {
+   "ans": null,
+   "flags": [
+    "renamed",
+    "no-navwarn"
+   ],
+   "frozen_at": "2026-12-19T09:19:22+00:00",
+   "lat": 38.8583,
+   "liftoff": "2026-12-18T17:12:00Z",
+   "location": "Taiyuan Satellite Launch Center, People's Republic of China",
+   "lon": 111.5802,
+   "lsp": "China Aerospace Science and Technology Corporation",
+   "name": "Long March 6A | Yaogan 50-05",
+   "net_first": "2026-12-18T17:10:00Z",
+   "net_last": "2026-12-18T17:12:00Z",
+   "orbit": "Low Earth Orbit",
+   "pad": "Launch Complex 9A",
+   "pred": {
+    "az_measured": null,
+    "az_used": null,
+    "corridor": [
+     160,
+     200
+    ],
+    "debris_warnings": [],
+    "dir": null,
+    "incl": null,
+    "incl_method": null,
+    "model": "v3",
+    "raan_at_net": null,
+    "site_ref": "太原衛星発射センター (CHN)",
+    "updated_at": "2026-12-19T09:19:22+00:00",
     "warnings": [],
     "zones": [],
     "zones_debris": []
@@ -22506,7 +22545,7 @@
     "model": "v3",
     "raan_at_net": null,
     "site_ref": "海南商業宇宙発射場 (CHN)",
-    "updated_at": "2026-12-18T09:43:49+00:00",
+    "updated_at": "2026-12-19T09:19:22+00:00",
     "warnings": [],
     "zones": [],
     "zones_debris": []
@@ -22793,7 +22832,7 @@
     "model": "v3",
     "raan_at_net": null,
     "site_ref": null,
-    "updated_at": "2026-12-18T09:43:49+00:00",
+    "updated_at": "2026-12-19T09:19:22+00:00",
     "warnings": [],
     "zones": [],
     "zones_debris": []
@@ -24621,7 +24660,7 @@
     "model": "v3",
     "raan_at_net": 180.48,
     "site_ref": "Starbase (USA)",
-    "updated_at": "2026-12-18T09:43:49+00:00",
+    "updated_at": "2026-12-19T09:19:22+00:00",
     "warnings": [
      "IV-2021/26"
     ],
@@ -25496,8 +25535,8 @@
    "orbit": "Low Earth Orbit",
    "pad": "Ariane Launch Area 1 (ELV)",
    "pred": {
-    "az_measured": null,
-    "az_used": null,
+    "az_measured": 58.5,
+    "az_used": 58.5,
     "corridor": [
      349,
      90
@@ -25505,15 +25544,91 @@
     "debris_warnings": [
      "HYDROPAC-3743/26"
     ],
-    "dir": null,
-    "incl": null,
-    "incl_method": null,
+    "dir": "east",
+    "incl": 31.91,
+    "incl_method": "bearing",
     "model": "v3",
-    "raan_at_net": null,
+    "raan_at_net": 176.82,
     "site_ref": "Guiana Space Centre (FRA)",
-    "updated_at": "2026-12-18T09:43:49+00:00",
-    "warnings": [],
-    "zones": [],
+    "updated_at": "2026-12-19T09:19:22+00:00",
+    "warnings": [
+     "IV-2028/26",
+     "HYDROPAC-3753/26"
+    ],
+    "zones": [
+     [
+      [
+       8.133333333333333,
+       -49.333333333333336
+      ],
+      [
+       8.1,
+       -49.3
+      ],
+      [
+       7.55,
+       -49.95
+      ],
+      [
+       7.583333333333333,
+       -49.983333333333334
+      ]
+     ],
+     [
+      [
+       18.216666666666665,
+       -39.7
+      ],
+      [
+       18.033333333333335,
+       -39.5
+      ],
+      [
+       15.766666666666667,
+       -41.916666666666664
+      ],
+      [
+       15.966666666666667,
+       -42.11666666666667
+      ]
+     ],
+     [
+      [
+       -33.666666666666664,
+       -112.66666666666667
+      ],
+      [
+       -34.46666666666667,
+       -111.9
+      ],
+      [
+       -48.733333333333334,
+       -150.2
+      ],
+      [
+       -47.81666666666667,
+       -150.51666666666668
+      ]
+     ],
+     [
+      [
+       -15.0,
+       -117.76666666666667
+      ],
+      [
+       -15.766666666666667,
+       -116.83333333333333
+      ],
+      [
+       -19.55,
+       -120.23333333333333
+      ],
+      [
+       -18.766666666666666,
+       -121.16666666666667
+      ]
+     ]
+    ],
     "zones_debris": [
      [
       [
