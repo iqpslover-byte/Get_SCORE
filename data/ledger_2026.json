@@ -112,7 +112,7 @@
    "lsp": "Arianespace",
    "name": "Ariane 62 | Metop-SG B1",
    "net_first": "2026-12-18T00:36:00Z",
-   "net_last": "2026-12-20T00:36:00Z",
+   "net_last": "2026-12-22T00:36:00Z",
    "orbit": "Sun-Synchronous Orbit",
    "pad": "Ariane Launch Area 4",
    "pred": {
@@ -127,9 +127,9 @@
     "incl": 34.02,
     "incl_method": "bearing",
     "model": "v3",
-    "raan_at_net": 37.0,
+    "raan_at_net": 38.97,
     "site_ref": "Guiana Space Centre (FRA)",
-    "updated_at": "2026-12-19T09:19:22+00:00",
+    "updated_at": "2026-12-20T09:28:32+00:00",
     "warnings": [
      "IV-2010/26",
      "HYDROPAC-3682/26"
@@ -1370,7 +1370,7 @@
     "model": "v3",
     "raan_at_net": null,
     "site_ref": "Rocket Lab LC-1 (NZL)",
-    "updated_at": "2026-12-19T09:19:22+00:00",
+    "updated_at": "2026-12-20T09:28:32+00:00",
     "warnings": [],
     "zones": [],
     "zones_debris": []
@@ -1456,6 +1456,42 @@
    },
    "rocket": "Electron",
    "status": "To Be Determined"
+  },
+  "2026-electron-lox-d-loaded-loxsat-1": {
+   "ans": null,
+   "flags": [],
+   "frozen_at": null,
+   "lat": -39.260881,
+   "liftoff": null,
+   "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+   "lon": 177.865826,
+   "lsp": "Rocket Lab",
+   "name": "Electron | LOX'd & Loaded (LOXSAT 1)",
+   "net_first": "2026-12-22T01:45:00Z",
+   "net_last": "2026-12-22T01:45:00Z",
+   "orbit": "Low Earth Orbit",
+   "pad": "Unknown Pad",
+   "pred": {
+    "az_measured": null,
+    "az_used": null,
+    "corridor": [
+     30,
+     200
+    ],
+    "debris_warnings": [],
+    "dir": null,
+    "incl": null,
+    "incl_method": null,
+    "model": "v3",
+    "raan_at_net": null,
+    "site_ref": "Rocket Lab LC-1 (NZL)",
+    "updated_at": "2026-12-20T09:28:32+00:00",
+    "warnings": [],
+    "zones": [],
+    "zones_debris": []
+   },
+   "rocket": "Electron",
+   "status": "Go for Launch"
   },
   "2026-electron-loxsat-1": {
    "ans": null,
@@ -2521,15 +2557,15 @@
   "2026-falcon-9-block-5-amazon-leo-lf-04": {
    "ans": null,
    "flags": [],
-   "frozen_at": null,
+   "frozen_at": "2026-12-20T09:28:32+00:00",
    "lat": 28.56194122,
-   "liftoff": null,
+   "liftoff": "2026-12-19T11:18:00Z",
    "location": "Cape Canaveral SFS, FL, USA",
    "lon": -80.57735736,
    "lsp": "SpaceX",
    "name": "Falcon 9 Block 5 | Amazon Leo (LF-04)",
    "net_first": "2026-12-19T08:53:00Z",
-   "net_last": "2026-12-19T08:53:00Z",
+   "net_last": "2026-12-19T11:18:00Z",
    "orbit": "Low Earth Orbit",
    "pad": "Space Launch Complex 40",
    "pred": {
@@ -2546,9 +2582,9 @@
     "incl": 52.99,
     "incl_method": "bearing",
     "model": "v3",
-    "raan_at_net": 116.42,
+    "raan_at_net": 152.77,
     "site_ref": "Kennedy Space Center (USA)",
-    "updated_at": "2026-12-19T09:19:22+00:00",
+    "updated_at": "2026-12-20T09:28:32+00:00",
     "warnings": [
      "IV-2016/26"
     ],
@@ -2648,7 +2684,7 @@
     ]
    },
    "rocket": "Falcon 9 Block 5",
-   "status": "Go for Launch"
+   "status": "Launch Successful"
   },
   "2026-falcon-9-block-5-bandwagon-5-dedicated-mid-inclination-rideshare": {
    "ans": {
@@ -9431,7 +9467,7 @@
     "model": "v3",
     "raan_at_net": 107.29,
     "site_ref": "Vandenberg SFB (USA)",
-    "updated_at": "2026-12-19T09:19:22+00:00",
+    "updated_at": "2026-12-20T09:28:32+00:00",
     "warnings": [
      "XII-898/26"
     ],
@@ -9861,7 +9897,7 @@
    "lsp": "SpaceX",
    "name": "Falcon 9 Block 5 | Starlink Group 15-21",
    "net_first": "2026-11-01T05:11:00Z",
-   "net_last": "2026-12-20T20:45:00Z",
+   "net_last": "2026-12-20T20:59:29Z",
    "orbit": "Low Earth Orbit",
    "pad": "Space Launch Complex 4E",
    "pred": {
@@ -9878,9 +9914,9 @@
     "incl": 69.43,
     "incl_method": "bearing",
     "model": "v3",
-    "raan_at_net": 115.11,
+    "raan_at_net": 118.74,
     "site_ref": "Vandenberg SFB (USA)",
-    "updated_at": "2026-12-19T09:19:22+00:00",
+    "updated_at": "2026-12-20T09:28:32+00:00",
     "warnings": [
      "XII-887/26"
     ],
@@ -16989,7 +17025,7 @@
     "model": "v3",
     "raan_at_net": null,
     "site_ref": "Vandenberg SFB (USA)",
-    "updated_at": "2026-12-19T09:19:22+00:00",
+    "updated_at": "2026-12-20T09:28:32+00:00",
     "warnings": [],
     "zones": [],
     "zones_debris": []
@@ -20313,7 +20349,7 @@
     "model": "v3",
     "raan_at_net": null,
     "site_ref": "酒泉衛星発射センター (CHN)",
-    "updated_at": "2026-12-19T09:19:22+00:00",
+    "updated_at": "2026-12-20T09:28:32+00:00",
     "warnings": [],
     "zones": [],
     "zones_debris": []
@@ -20976,7 +21012,7 @@
    "lsp": "China Aerospace Science and Technology Corporation",
    "name": "Long March 4B | Unknown Payload",
    "net_first": "2026-12-09T23:25:00Z",
-   "net_last": "2026-12-26T10:00:00Z",
+   "net_last": "2026-12-26T11:40:00Z",
    "orbit": "Unknown",
    "pad": "Launch Area 94 (SLS-2 / 603)",
    "pred": {
@@ -20999,7 +21035,7 @@
     "zones_debris": []
    },
    "rocket": "Long March 4B",
-   "status": "To Be Confirmed"
+   "status": "Go for Launch"
   },
   "2026-long-march-4b-yaogan-53-01-to-03-56-01-to-03": {
    "ans": {
@@ -22545,7 +22581,7 @@
     "model": "v3",
     "raan_at_net": null,
     "site_ref": "海南商業宇宙発射場 (CHN)",
-    "updated_at": "2026-12-19T09:19:22+00:00",
+    "updated_at": "2026-12-20T09:28:32+00:00",
     "warnings": [],
     "zones": [],
     "zones_debris": []
@@ -24647,6 +24683,7 @@
      130
     ],
     "debris_warnings": [
+     "IV-2026/26",
      "XII-897/26",
      "XII-890/26",
      "HYDROPAC-3738/26",
@@ -24660,7 +24697,7 @@
     "model": "v3",
     "raan_at_net": 180.48,
     "site_ref": "Starbase (USA)",
-    "updated_at": "2026-12-19T09:19:22+00:00",
+    "updated_at": "2026-12-20T09:28:32+00:00",
     "warnings": [
      "IV-2021/26"
     ],
@@ -24839,6 +24876,68 @@
      ]
     ],
     "zones_debris": [
+     [
+      [
+       25.933333333333334,
+       -97.15
+      ],
+      [
+       25.933333333333334,
+       -97.08333333333333
+      ],
+      [
+       25.95,
+       -96.46666666666667
+      ],
+      [
+       25.983333333333334,
+       -96.41666666666667
+      ],
+      [
+       26.166666666666668,
+       -96.36666666666666
+      ],
+      [
+       26.333333333333332,
+       -96.86666666666666
+      ],
+      [
+       26.766666666666666,
+       -97.46666666666667
+      ],
+      [
+       26.6,
+       -97.45
+      ],
+      [
+       26.366666666666667,
+       -97.21666666666667
+      ],
+      [
+       26.233333333333334,
+       -97.15
+      ],
+      [
+       26.1,
+       -97.13333333333334
+      ],
+      [
+       26.066666666666666,
+       -97.15
+      ],
+      [
+       26.05,
+       -97.18333333333334
+      ],
+      [
+       26.016666666666666,
+       -97.21666666666667
+      ],
+      [
+       25.966666666666665,
+       -97.2
+      ]
+     ],
      [
       [
        9.15,
@@ -25550,7 +25649,7 @@
     "model": "v3",
     "raan_at_net": 176.82,
     "site_ref": "Guiana Space Centre (FRA)",
-    "updated_at": "2026-12-19T09:19:22+00:00",
+    "updated_at": "2026-12-20T09:28:32+00:00",
     "warnings": [
      "IV-2028/26",
      "HYDROPAC-3753/26"
