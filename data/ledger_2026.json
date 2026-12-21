@@ -129,7 +129,7 @@
     "model": "v3",
     "raan_at_net": 38.97,
     "site_ref": "Guiana Space Centre (FRA)",
-    "updated_at": "2026-12-20T09:28:32+00:00",
+    "updated_at": "2026-12-21T10:43:37+00:00",
     "warnings": [
      "IV-2010/26",
      "HYDROPAC-3682/26"
@@ -1370,7 +1370,7 @@
     "model": "v3",
     "raan_at_net": null,
     "site_ref": "Rocket Lab LC-1 (NZL)",
-    "updated_at": "2026-12-20T09:28:32+00:00",
+    "updated_at": "2026-12-21T10:43:37+00:00",
     "warnings": [],
     "zones": [],
     "zones_debris": []
@@ -1468,7 +1468,7 @@
    "lsp": "Rocket Lab",
    "name": "Electron | LOX'd & Loaded (LOXSAT 1)",
    "net_first": "2026-12-22T01:45:00Z",
-   "net_last": "2026-12-22T01:45:00Z",
+   "net_last": "2026-12-23T01:45:00Z",
    "orbit": "Low Earth Orbit",
    "pad": "Unknown Pad",
    "pred": {
@@ -1485,7 +1485,7 @@
     "model": "v3",
     "raan_at_net": null,
     "site_ref": "Rocket Lab LC-1 (NZL)",
-    "updated_at": "2026-12-20T09:28:32+00:00",
+    "updated_at": "2026-12-21T10:43:37+00:00",
     "warnings": [],
     "zones": [],
     "zones_debris": []
@@ -2555,8 +2555,36 @@
    "status": "Launch in Flight"
   },
   "2026-falcon-9-block-5-amazon-leo-lf-04": {
-   "ans": null,
-   "flags": [],
+   "ans": {
+    "checked_at": "2026-12-21T10:43:37+00:00",
+    "cospar": "2026-288",
+    "d_incl": 89.015,
+    "d_raan": 57.311,
+    "identified": true,
+    "incl": 142.005,
+    "incl_spread": 0.07,
+    "n_objects": 2,
+    "objects": [
+     {
+      "incl": "142.04",
+      "intldes": "2026-288B",
+      "name": "OBJECT B",
+      "norad": "101716"
+     },
+     {
+      "incl": "141.97",
+      "intldes": "2026-288A",
+      "name": "OBJECT A",
+      "norad": "101715"
+     }
+    ],
+    "raan": 210.053,
+    "raan_epoch": 216.355,
+    "raan_pred": 152.742
+   },
+   "flags": [
+    "site-unmapped"
+   ],
    "frozen_at": "2026-12-20T09:28:32+00:00",
    "lat": 28.56194122,
    "liftoff": "2026-12-19T11:18:00Z",
@@ -9448,7 +9476,7 @@
    "lsp": "SpaceX",
    "name": "Falcon 9 Block 5 | Starlink Group 15-19",
    "net_first": "2026-12-21T20:30:00Z",
-   "net_last": "2026-12-23T20:02:00Z",
+   "net_last": "2026-12-30T18:21:00Z",
    "orbit": "Low Earth Orbit",
    "pad": "Space Launch Complex 4E",
    "pred": {
@@ -9465,9 +9493,9 @@
     "incl": 69.43,
     "incl_method": "bearing",
     "model": "v3",
-    "raan_at_net": 107.29,
+    "raan_at_net": 88.87,
     "site_ref": "Vandenberg SFB (USA)",
-    "updated_at": "2026-12-20T09:28:32+00:00",
+    "updated_at": "2026-12-21T10:43:37+00:00",
     "warnings": [
      "XII-898/26"
     ],
@@ -9897,7 +9925,7 @@
    "lsp": "SpaceX",
    "name": "Falcon 9 Block 5 | Starlink Group 15-21",
    "net_first": "2026-11-01T05:11:00Z",
-   "net_last": "2026-12-20T20:59:29Z",
+   "net_last": "2026-12-23T20:02:00Z",
    "orbit": "Low Earth Orbit",
    "pad": "Space Launch Complex 4E",
    "pred": {
@@ -9914,9 +9942,9 @@
     "incl": 69.43,
     "incl_method": "bearing",
     "model": "v3",
-    "raan_at_net": 118.74,
+    "raan_at_net": 107.29,
     "site_ref": "Vandenberg SFB (USA)",
-    "updated_at": "2026-12-20T09:28:32+00:00",
+    "updated_at": "2026-12-21T10:43:37+00:00",
     "warnings": [
      "XII-887/26"
     ],
@@ -15602,7 +15630,123 @@
    "status": "Launch Successful"
   },
   "2026-falcon-9-block-5-ussf-321": {
-   "ans": null,
+   "ans": {
+    "checked_at": "2026-12-21T10:43:37+00:00",
+    "cospar": "2026-283",
+    "d_incl": -1.22,
+    "d_raan": null,
+    "identified": true,
+    "incl": 80.03,
+    "incl_spread": 0.04,
+    "n_objects": 17,
+    "objects": [
+     {
+      "incl": "80.05",
+      "intldes": "2026-283S",
+      "name": "USA 883",
+      "norad": "101667"
+     },
+     {
+      "incl": "80.04",
+      "intldes": "2026-283R",
+      "name": "USA 882",
+      "norad": "101666"
+     },
+     {
+      "incl": "80.04",
+      "intldes": "2026-283Q",
+      "name": "USA 881",
+      "norad": "101665"
+     },
+     {
+      "incl": "80.03",
+      "intldes": "2026-283P",
+      "name": "USA 880",
+      "norad": "101664"
+     },
+     {
+      "incl": "80.03",
+      "intldes": "2026-283N",
+      "name": "USA 879",
+      "norad": "101663"
+     },
+     {
+      "incl": "80.04",
+      "intldes": "2026-283M",
+      "name": "USA 878",
+      "norad": "101662"
+     },
+     {
+      "incl": "80.03",
+      "intldes": "2026-283L",
+      "name": "USA 877",
+      "norad": "101661"
+     },
+     {
+      "incl": "80.01",
+      "intldes": "2026-283K",
+      "name": "USA 876",
+      "norad": "101660"
+     },
+     {
+      "incl": "80.03",
+      "intldes": "2026-283J",
+      "name": "USA 875",
+      "norad": "101659"
+     },
+     {
+      "incl": "80.03",
+      "intldes": "2026-283H",
+      "name": "USA 874",
+      "norad": "101658"
+     },
+     {
+      "incl": "80.03",
+      "intldes": "2026-283G",
+      "name": "USA 873",
+      "norad": "101657"
+     },
+     {
+      "incl": "80.03",
+      "intldes": "2026-283F",
+      "name": "USA 872",
+      "norad": "101656"
+     },
+     {
+      "incl": "80.03",
+      "intldes": "2026-283E",
+      "name": "USA 871",
+      "norad": "101655"
+     },
+     {
+      "incl": "80.03",
+      "intldes": "2026-283D",
+      "name": "USA 870",
+      "norad": "101654"
+     },
+     {
+      "incl": "80.04",
+      "intldes": "2026-283C",
+      "name": "USA 869",
+      "norad": "101653"
+     },
+     {
+      "incl": "80.03",
+      "intldes": "2026-283B",
+      "name": "USA 868",
+      "norad": "101652"
+     },
+     {
+      "incl": "80.03",
+      "intldes": "2026-283A",
+      "name": "USA 867",
+      "norad": "101651"
+     }
+    ],
+    "raan": null,
+    "raan_epoch": null,
+    "raan_pred": null
+   },
    "flags": [
     "renamed",
     "ambiguous-cospar"
@@ -17025,7 +17169,7 @@
     "model": "v3",
     "raan_at_net": null,
     "site_ref": "Vandenberg SFB (USA)",
-    "updated_at": "2026-12-20T09:28:32+00:00",
+    "updated_at": "2026-12-21T10:43:37+00:00",
     "warnings": [],
     "zones": [],
     "zones_debris": []
@@ -20349,7 +20493,7 @@
     "model": "v3",
     "raan_at_net": null,
     "site_ref": "酒泉衛星発射センター (CHN)",
-    "updated_at": "2026-12-20T09:28:32+00:00",
+    "updated_at": "2026-12-21T10:43:37+00:00",
     "warnings": [],
     "zones": [],
     "zones_debris": []
@@ -21783,10 +21927,37 @@
    "status": "Launch Successful"
   },
   "2026-long-march-6a-yaogan-50-05": {
-   "ans": null,
+   "ans": {
+    "checked_at": "2026-12-21T10:43:37+00:00",
+    "cospar": "2026-288",
+    "d_incl": null,
+    "d_raan": null,
+    "identified": true,
+    "incl": 142.005,
+    "incl_spread": 0.07,
+    "n_objects": 2,
+    "objects": [
+     {
+      "incl": "142.04",
+      "intldes": "2026-288B",
+      "name": "OBJECT B",
+      "norad": "101716"
+     },
+     {
+      "incl": "141.97",
+      "intldes": "2026-288A",
+      "name": "OBJECT A",
+      "norad": "101715"
+     }
+    ],
+    "raan": 205.894,
+    "raan_epoch": 216.355,
+    "raan_pred": null
+   },
    "flags": [
     "renamed",
-    "no-navwarn"
+    "no-navwarn",
+    "site-unmapped"
    ],
    "frozen_at": "2026-12-19T09:19:22+00:00",
    "lat": 38.8583,
@@ -22553,18 +22724,21 @@
    "rocket": "Long March 8A",
    "status": "Launch Successful"
   },
-  "2026-long-march-8a-satnet-leo-group-tbd": {
+  "2026-long-march-8a-satnet-leo-group-32": {
    "ans": null,
-   "flags": [],
-   "frozen_at": null,
+   "flags": [
+    "renamed",
+    "no-navwarn"
+   ],
+   "frozen_at": "2026-12-21T10:43:37+00:00",
    "lat": 19.597275,
-   "liftoff": null,
+   "liftoff": "2026-12-21T00:46:00Z",
    "location": "Wenchang Space Launch Site, People's Republic of China",
    "lon": 110.930753,
    "lsp": "China Aerospace Science and Technology Corporation",
-   "name": "Long March 8A | SatNet LEO Group TBD?",
+   "name": "Long March 8A | SatNet LEO Group 32",
    "net_first": "2026-12-20T23:00:00Z",
-   "net_last": "2026-12-21T00:40:00Z",
+   "net_last": "2026-12-21T00:46:00Z",
    "orbit": "Low Earth Orbit",
    "pad": "Commercial LC-1",
    "pred": {
@@ -22581,13 +22755,13 @@
     "model": "v3",
     "raan_at_net": null,
     "site_ref": "海南商業宇宙発射場 (CHN)",
-    "updated_at": "2026-12-20T09:28:32+00:00",
+    "updated_at": "2026-12-21T10:43:37+00:00",
     "warnings": [],
     "zones": [],
     "zones_debris": []
    },
    "rocket": "Long March 8A",
-   "status": "Go for Launch"
+   "status": "Launch Successful"
   },
   "2026-long-march-8a-spacesail-polar-group-14": {
    "ans": {
@@ -24672,7 +24846,7 @@
    "lsp": "SpaceX",
    "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
    "net_first": "2026-12-31T00:00:00Z",
-   "net_last": "2026-12-20T21:00:00Z",
+   "net_last": "2026-12-21T21:00:00Z",
    "orbit": "Low Earth Orbit",
    "pad": "Orbital Launch Pad 2",
    "pred": {
@@ -24695,9 +24869,9 @@
     "incl": 31.35,
     "incl_method": "apex",
     "model": "v3",
-    "raan_at_net": 180.48,
+    "raan_at_net": 181.46,
     "site_ref": "Starbase (USA)",
-    "updated_at": "2026-12-20T09:28:32+00:00",
+    "updated_at": "2026-12-21T10:43:37+00:00",
     "warnings": [
      "IV-2021/26"
     ],
@@ -25649,7 +25823,7 @@
     "model": "v3",
     "raan_at_net": 176.82,
     "site_ref": "Guiana Space Centre (FRA)",
-    "updated_at": "2026-12-20T09:28:32+00:00",
+    "updated_at": "2026-12-21T10:43:37+00:00",
     "warnings": [
      "IV-2028/26",
      "HYDROPAC-3753/26"
