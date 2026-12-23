@@ -103,10 +103,12 @@
   },
   "2026-ariane-62-metop-sg-b1": {
    "ans": null,
-   "flags": [],
-   "frozen_at": null,
+   "flags": [
+    "vanished-before-status"
+   ],
+   "frozen_at": "2026-12-23T10:14:06+00:00",
    "lat": 5.256319,
-   "liftoff": null,
+   "liftoff": "2026-12-23T00:36:00Z",
    "location": "Guiana Space Centre, French Guiana",
    "lon": -52.786838,
    "lsp": "Arianespace",
@@ -1391,7 +1393,7 @@
     "model": "v3",
     "raan_at_net": null,
     "site_ref": "Rocket Lab LC-1 (NZL)",
-    "updated_at": "2026-12-22T10:22:13+00:00",
+    "updated_at": "2026-12-23T10:14:06+00:00",
     "warnings": [],
     "zones": [],
     "zones_debris": []
@@ -1489,7 +1491,7 @@
    "lsp": "Rocket Lab",
    "name": "Electron | LOX'd & Loaded (LOXSAT 1)",
    "net_first": "2026-12-22T01:45:00Z",
-   "net_last": "2026-12-23T01:45:00Z",
+   "net_last": "2026-12-23T05:16:00Z",
    "orbit": "Low Earth Orbit",
    "pad": "Unknown Pad",
    "pred": {
@@ -1506,7 +1508,7 @@
     "model": "v3",
     "raan_at_net": null,
     "site_ref": "Rocket Lab LC-1 (NZL)",
-    "updated_at": "2026-12-22T10:22:13+00:00",
+    "updated_at": "2026-12-23T10:14:06+00:00",
     "warnings": [],
     "zones": [],
     "zones_debris": []
@@ -9514,7 +9516,7 @@
     "model": "v3",
     "raan_at_net": null,
     "site_ref": "Vandenberg SFB (USA)",
-    "updated_at": "2026-12-22T10:22:13+00:00",
+    "updated_at": "2026-12-23T10:14:06+00:00",
     "warnings": [],
     "zones": [],
     "zones_debris": []
@@ -9813,7 +9815,7 @@
     "model": "v3",
     "raan_at_net": 107.29,
     "site_ref": "Vandenberg SFB (USA)",
-    "updated_at": "2026-12-22T10:22:13+00:00",
+    "updated_at": "2026-12-23T10:14:06+00:00",
     "warnings": [
      "XII-902/26"
     ],
@@ -17007,7 +17009,7 @@
     "model": "v3",
     "raan_at_net": null,
     "site_ref": "Vandenberg SFB (USA)",
-    "updated_at": "2026-12-22T10:22:13+00:00",
+    "updated_at": "2026-12-23T10:14:06+00:00",
     "warnings": [],
     "zones": [],
     "zones_debris": []
@@ -19593,7 +19595,33 @@
    "status": "Go for Launch"
   },
   "2026-kuaizhou-1a-centispace-1-group-07-01-02": {
-   "ans": null,
+   "ans": {
+    "checked_at": "2026-12-23T10:14:06+00:00",
+    "cospar": "2026-291",
+    "d_incl": null,
+    "d_raan": null,
+    "identified": true,
+    "incl": 55.09,
+    "incl_spread": 0.0,
+    "n_objects": 2,
+    "objects": [
+     {
+      "incl": "55.09",
+      "intldes": "2026-291B",
+      "name": "OBJECT B",
+      "norad": "101752"
+     },
+     {
+      "incl": "55.09",
+      "intldes": "2026-291A",
+      "name": "OBJECT A",
+      "norad": "101751"
+     }
+    ],
+    "raan": 326.47,
+    "raan_epoch": 322.229,
+    "raan_pred": null
+   },
    "flags": [
     "no-navwarn"
    ],
@@ -20390,7 +20418,7 @@
     "model": "v3",
     "raan_at_net": null,
     "site_ref": "酒泉衛星発射センター (CHN)",
-    "updated_at": "2026-12-22T10:22:13+00:00",
+    "updated_at": "2026-12-23T10:14:06+00:00",
     "warnings": [],
     "zones": [],
     "zones_debris": []
@@ -23446,6 +23474,39 @@
    "rocket": "RFA One",
    "status": "To Be Determined"
   },
+  "2026-smart-dragon-3-geely-constellation-group-07": {
+   "ans": null,
+   "flags": [],
+   "frozen_at": null,
+   "lat": 36.631333,
+   "liftoff": null,
+   "location": "Haiyang Oriental Spaceport",
+   "lon": 121.198361,
+   "lsp": "China Rocket Co. Ltd.",
+   "name": "Smart Dragon 3 | Geely Constellation Group 07?",
+   "net_first": "2026-12-27T00:50:00Z",
+   "net_last": "2026-12-27T00:50:00Z",
+   "orbit": "Low Earth Orbit",
+   "pad": "Haiyang offshore launch location",
+   "pred": {
+    "az_measured": null,
+    "az_used": null,
+    "corridor": null,
+    "debris_warnings": [],
+    "dir": null,
+    "incl": null,
+    "incl_method": null,
+    "model": "v3",
+    "raan_at_net": null,
+    "site_ref": null,
+    "updated_at": "2026-12-23T10:14:06+00:00",
+    "warnings": [],
+    "zones": [],
+    "zones_debris": []
+   },
+   "rocket": "Smart Dragon 3",
+   "status": "Go for Launch"
+  },
   "2026-smart-dragon-3-ose-hs-01-02": {
    "ans": {
     "checked_at": "2026-09-20T08:38:47+00:00",
@@ -23745,6 +23806,43 @@
    },
    "rocket": "Soyuz 2.1b Fregat",
    "status": "To Be Determined"
+  },
+  "2026-soyuz-2-1b-fregat-kosmos-eks-7-tundra-7": {
+   "ans": null,
+   "flags": [
+    "non-leo",
+    "no-navwarn",
+    "ambiguous-cospar"
+   ],
+   "frozen_at": "2026-12-23T10:14:06+00:00",
+   "lat": 62.925556,
+   "liftoff": "2026-12-22T21:00:00Z",
+   "location": "Plesetsk Cosmodrome, Russian Federation",
+   "lon": 40.577778,
+   "lsp": "Russian Space Forces",
+   "name": "Soyuz 2.1b/Fregat | Kosmos (EKS 7/Tundra 7?)",
+   "net_first": "2026-12-22T21:00:00Z",
+   "net_last": "2026-12-22T21:00:00Z",
+   "orbit": "Elliptical Orbit",
+   "pad": "Unknown Pad",
+   "pred": {
+    "az_measured": null,
+    "az_used": null,
+    "corridor": null,
+    "debris_warnings": [],
+    "dir": null,
+    "incl": null,
+    "incl_method": null,
+    "model": "v3",
+    "raan_at_net": null,
+    "site_ref": null,
+    "updated_at": "2026-12-23T10:14:06+00:00",
+    "warnings": [],
+    "zones": [],
+    "zones_debris": []
+   },
+   "rocket": "Soyuz 2.1b Fregat",
+   "status": "Go for Launch"
   },
   "2026-soyuz-2-1b-fregat-kosmos-unknown-payload": {
    "ans": {
@@ -24809,7 +24907,9 @@
   },
   "2026-starship-starlink-group-31-3-starship-flight-16": {
    "ans": null,
-   "flags": [],
+   "flags": [
+    "ambiguous-cospar"
+   ],
    "frozen_at": "2026-12-22T10:22:13+00:00",
    "lat": 25.99677,
    "liftoff": "2026-12-21T21:13:57Z",
@@ -25776,7 +25876,7 @@
    "lsp": "Avio S.p.A",
    "name": "Vega-C | IRIDE 1",
    "net_first": "2026-12-23T00:00:00Z",
-   "net_last": "2026-12-26T09:44:25Z",
+   "net_last": "2026-12-31T00:00:00Z",
    "orbit": "Low Earth Orbit",
    "pad": "Ariane Launch Area 1 (ELV)",
    "pred": {
@@ -25795,9 +25895,9 @@
     "incl": 31.91,
     "incl_method": "bearing",
     "model": "v3",
-    "raan_at_net": 179.78,
+    "raan_at_net": 38.2,
     "site_ref": "Guiana Space Centre (FRA)",
-    "updated_at": "2026-12-22T10:22:13+00:00",
+    "updated_at": "2026-12-23T10:14:06+00:00",
     "warnings": [
      "IV-2028/26",
      "HYDROPAC-3753/26"
@@ -25952,7 +26052,7 @@
     ]
    },
    "rocket": "Vega-C",
-   "status": "To Be Confirmed"
+   "status": "To Be Determined"
   },
   "2026-vega-c-sentinel-3c-flex": {
    "ans": {
