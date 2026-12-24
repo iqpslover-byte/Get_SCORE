@@ -102,9 +102,37 @@
    "status": "Launch Successful"
   },
   "2026-ariane-62-metop-sg-b1": {
-   "ans": null,
+   "ans": {
+    "checked_at": "2026-12-24T10:31:06+00:00",
+    "cospar": "2026-293",
+    "d_incl": 5.98,
+    "d_raan": 55.154,
+    "identified": true,
+    "incl": 40.0,
+    "incl_spread": 0.0,
+    "n_objects": 2,
+    "objects": [
+     {
+      "incl": "40.00",
+      "intldes": "2026-293B",
+      "name": "ELECTRON R/B",
+      "norad": "101779"
+     },
+     {
+      "incl": "40.00",
+      "intldes": "2026-293A",
+      "name": "LOXSAT/KICK STAGE",
+      "norad": "101778"
+     }
+    ],
+    "raan": 95.122,
+    "raan_epoch": 90.891,
+    "raan_pred": 39.968
+   },
    "flags": [
-    "vanished-before-status"
+    "vanished-before-status",
+    "site-unmapped",
+    "early-tle"
    ],
    "frozen_at": "2026-12-23T10:14:06+00:00",
    "lat": 5.256319,
@@ -1376,7 +1404,7 @@
    "lsp": "Rocket Lab",
    "name": "Electron | BlackSky Gen-3 7",
    "net_first": "2026-12-31T00:00:00Z",
-   "net_last": "2026-12-26T05:15:00Z",
+   "net_last": "2026-12-26T12:45:00Z",
    "orbit": "Low Earth Orbit",
    "pad": "Unknown Pad",
    "pred": {
@@ -1386,20 +1414,59 @@
      30,
      200
     ],
-    "debris_warnings": [],
+    "debris_warnings": [
+     "HYDROPAC-3783/26"
+    ],
     "dir": null,
     "incl": null,
     "incl_method": null,
     "model": "v3",
     "raan_at_net": null,
     "site_ref": "Rocket Lab LC-1 (NZL)",
-    "updated_at": "2026-12-23T10:14:06+00:00",
+    "updated_at": "2026-12-24T10:31:06+00:00",
     "warnings": [],
     "zones": [],
-    "zones_debris": []
+    "zones_debris": [
+     [
+      [
+       -36.8,
+       -177.5
+      ],
+      [
+       -34.6,
+       -172.1
+      ],
+      [
+       -35.6,
+       -171.5
+      ],
+      [
+       -37.9,
+       -176.9
+      ]
+     ],
+     [
+      [
+       -32.5,
+       -164.6
+      ],
+      [
+       -31.1,
+       -160.25
+      ],
+      [
+       -32.1,
+       -159.8
+      ],
+      [
+       -33.5,
+       -164.2
+      ]
+     ]
+    ]
    },
    "rocket": "Electron",
-   "status": "To Be Confirmed"
+   "status": "Go for Launch"
   },
   "2026-electron-happily-ever-faster-blacksky-gen-3-5": {
    "ans": {
@@ -1481,11 +1548,41 @@
    "status": "To Be Determined"
   },
   "2026-electron-lox-d-loaded-loxsat-1": {
-   "ans": null,
-   "flags": [],
-   "frozen_at": null,
+   "ans": {
+    "checked_at": "2026-12-24T10:31:06+00:00",
+    "cospar": "2026-293",
+    "d_incl": null,
+    "d_raan": null,
+    "identified": true,
+    "incl": 40.0,
+    "incl_spread": 0.0,
+    "n_objects": 2,
+    "objects": [
+     {
+      "incl": "40.00",
+      "intldes": "2026-293B",
+      "name": "ELECTRON R/B",
+      "norad": "101779"
+     },
+     {
+      "incl": "40.00",
+      "intldes": "2026-293A",
+      "name": "LOXSAT/KICK STAGE",
+      "norad": "101778"
+     }
+    ],
+    "raan": 93.87,
+    "raan_epoch": 90.891,
+    "raan_pred": null
+   },
+   "flags": [
+    "no-navwarn",
+    "site-unmapped",
+    "early-tle"
+   ],
+   "frozen_at": "2026-12-24T10:31:06+00:00",
    "lat": -39.260881,
-   "liftoff": null,
+   "liftoff": "2026-12-23T05:16:00Z",
    "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
    "lon": 177.865826,
    "lsp": "Rocket Lab",
@@ -1508,13 +1605,13 @@
     "model": "v3",
     "raan_at_net": null,
     "site_ref": "Rocket Lab LC-1 (NZL)",
-    "updated_at": "2026-12-23T10:14:06+00:00",
+    "updated_at": "2026-12-24T10:31:06+00:00",
     "warnings": [],
     "zones": [],
     "zones_debris": []
    },
    "rocket": "Electron",
-   "status": "Go for Launch"
+   "status": "Launch Successful"
   },
   "2026-electron-loxsat-1": {
    "ans": null,
@@ -9516,7 +9613,7 @@
     "model": "v3",
     "raan_at_net": null,
     "site_ref": "Vandenberg SFB (USA)",
-    "updated_at": "2026-12-23T10:14:06+00:00",
+    "updated_at": "2026-12-24T10:31:06+00:00",
     "warnings": [],
     "zones": [],
     "zones_debris": []
@@ -9798,7 +9895,7 @@
    "lsp": "SpaceX",
    "name": "Falcon 9 Block 5 | Starlink Group 15-21",
    "net_first": "2026-11-01T05:11:00Z",
-   "net_last": "2026-12-23T20:02:00Z",
+   "net_last": "2026-12-26T19:18:00Z",
    "orbit": "Low Earth Orbit",
    "pad": "Space Launch Complex 4E",
    "pred": {
@@ -9813,9 +9910,9 @@
     "incl": 69.43,
     "incl_method": "bearing",
     "model": "v3",
-    "raan_at_net": 107.29,
+    "raan_at_net": 99.22,
     "site_ref": "Vandenberg SFB (USA)",
-    "updated_at": "2026-12-23T10:14:06+00:00",
+    "updated_at": "2026-12-24T10:31:06+00:00",
     "warnings": [
      "XII-902/26"
     ],
@@ -16996,22 +17093,139 @@
    "orbit": "Low Earth Orbit",
    "pad": "Space Launch Complex 4E",
    "pred": {
-    "az_measured": null,
-    "az_used": null,
+    "az_measured": 154.7,
+    "az_used": 154.7,
     "corridor": [
      153,
      240
     ],
     "debris_warnings": [],
-    "dir": null,
-    "incl": null,
-    "incl_method": null,
+    "dir": "south",
+    "incl": 69.43,
+    "incl_method": "bearing",
     "model": "v3",
-    "raan_at_net": null,
+    "raan_at_net": 197.97,
     "site_ref": "Vandenberg SFB (USA)",
-    "updated_at": "2026-12-23T10:14:06+00:00",
-    "warnings": [],
-    "zones": [],
+    "updated_at": "2026-12-24T10:31:06+00:00",
+    "warnings": [
+     "XII-907/26"
+    ],
+    "zones": [
+     [
+      [
+       34.31666666666667,
+       -120.56666666666666
+      ],
+      [
+       34.45,
+       -120.61666666666666
+      ],
+      [
+       34.6,
+       -120.65
+      ],
+      [
+       34.666666666666664,
+       -120.63333333333334
+      ],
+      [
+       34.516666666666666,
+       -120.3
+      ],
+      [
+       34.2,
+       -120.1
+      ],
+      [
+       33.25,
+       -119.63333333333334
+      ],
+      [
+       32.5,
+       -119.3
+      ],
+      [
+       32.083333333333336,
+       -119.13333333333334
+      ],
+      [
+       32.083333333333336,
+       -119.15
+      ]
+     ],
+     [
+      [
+       30.433333333333334,
+       -118.51666666666667
+      ],
+      [
+       31.383333333333333,
+       -118.78333333333333
+      ],
+      [
+       30.766666666666666,
+       -118.25
+      ],
+      [
+       29.8,
+       -117.65
+      ],
+      [
+       29.866666666666667,
+       -117.9
+      ],
+      [
+       29.583333333333332,
+       -118.2
+      ]
+     ],
+     [
+      [
+       29.25,
+       -118.03333333333333
+      ],
+      [
+       29.4,
+       -118.13333333333334
+      ],
+      [
+       29.583333333333332,
+       -118.2
+      ],
+      [
+       29.866666666666667,
+       -117.9
+      ],
+      [
+       29.8,
+       -117.65
+      ],
+      [
+       29.6,
+       -117.26666666666667
+      ],
+      [
+       28.833333333333332,
+       -117.31666666666666
+      ],
+      [
+       28.25,
+       -117.31666666666666
+      ],
+      [
+       28.266666666666666,
+       -117.35
+      ],
+      [
+       28.833333333333332,
+       -117.81666666666666
+      ],
+      [
+       29.033333333333335,
+       -117.98333333333333
+      ]
+     ]
+    ],
     "zones_debris": []
    },
    "rocket": "Falcon 9 Block 5",
@@ -23499,7 +23713,7 @@
     "model": "v3",
     "raan_at_net": null,
     "site_ref": null,
-    "updated_at": "2026-12-23T10:14:06+00:00",
+    "updated_at": "2026-12-24T10:31:06+00:00",
     "warnings": [],
     "zones": [],
     "zones_debris": []
@@ -23730,11 +23944,15 @@
    "status": "To Be Determined"
   },
   "2026-soyuz-2-1b-fregat-glonass-k1-kosmos-2621": {
-   "ans": null,
+   "ans": {
+    "checked_at": "2026-12-24T10:31:06+00:00",
+    "identified": false
+   },
    "flags": [
     "non-leo",
     "no-navwarn",
-    "ambiguous-cospar"
+    "ambiguous-cospar",
+    "no-tle-timeout"
    ],
    "frozen_at": "2026-11-08T10:28:13+00:00",
    "lat": 62.9273,
@@ -23822,7 +24040,7 @@
    "lsp": "Russian Space Forces",
    "name": "Soyuz 2.1b/Fregat | Kosmos (EKS 7/Tundra 7?)",
    "net_first": "2026-12-22T21:00:00Z",
-   "net_last": "2026-12-22T21:00:00Z",
+   "net_last": "2026-12-31T00:00:00Z",
    "orbit": "Elliptical Orbit",
    "pad": "Unknown Pad",
    "pred": {
@@ -23842,7 +24060,7 @@
     "zones_debris": []
    },
    "rocket": "Soyuz 2.1b Fregat",
-   "status": "Go for Launch"
+   "status": "To Be Determined"
   },
   "2026-soyuz-2-1b-fregat-kosmos-unknown-payload": {
    "ans": {
@@ -25876,7 +26094,7 @@
    "lsp": "Avio S.p.A",
    "name": "Vega-C | IRIDE 1",
    "net_first": "2026-12-23T00:00:00Z",
-   "net_last": "2026-12-31T00:00:00Z",
+   "net_last": "2026-12-28T09:44:25Z",
    "orbit": "Low Earth Orbit",
    "pad": "Ariane Launch Area 1 (ELV)",
    "pred": {
@@ -25895,9 +26113,9 @@
     "incl": 31.91,
     "incl_method": "bearing",
     "model": "v3",
-    "raan_at_net": 38.2,
+    "raan_at_net": 181.75,
     "site_ref": "Guiana Space Centre (FRA)",
-    "updated_at": "2026-12-23T10:14:06+00:00",
+    "updated_at": "2026-12-24T10:31:06+00:00",
     "warnings": [
      "IV-2028/26",
      "HYDROPAC-3753/26"
@@ -26052,7 +26270,7 @@
     ]
    },
    "rocket": "Vega-C",
-   "status": "To Be Determined"
+   "status": "Go for Launch"
   },
   "2026-vega-c-sentinel-3c-flex": {
    "ans": {
