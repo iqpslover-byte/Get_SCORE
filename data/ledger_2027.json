@@ -1,17 +1,19 @@
 {
  "records": {
-  "2027-falcon-9-block-5-nrol-195": {
+  "2027-falcon-9-block-5-starlink-group-15-19": {
    "ans": null,
-   "flags": [],
+   "flags": [
+    "renamed"
+   ],
    "frozen_at": null,
    "lat": 34.632,
    "liftoff": null,
    "location": "Vandenberg SFB, CA, USA",
    "lon": -120.611,
    "lsp": "SpaceX",
-   "name": "Falcon 9 Block 5 | NROL-195",
+   "name": "Falcon 9 Block 5 | Starlink Group 15-19",
    "net_first": "2027-01-03T08:50:00Z",
-   "net_last": "2027-01-03T08:50:00Z",
+   "net_last": "2027-01-02T17:38:00Z",
    "orbit": "Low Earth Orbit",
    "pad": "Space Launch Complex 4E",
    "pred": {
@@ -28,13 +30,13 @@
     "model": "v3",
     "raan_at_net": null,
     "site_ref": "Vandenberg SFB (USA)",
-    "updated_at": "2026-12-24T10:31:06+00:00",
+    "updated_at": "2026-12-25T10:41:21+00:00",
     "warnings": [],
     "zones": [],
     "zones_debris": []
    },
    "rocket": "Falcon 9 Block 5",
-   "status": "To Be Confirmed"
+   "status": "Go for Launch"
   },
   "2027-h3-30-igs-optical-time-diversification-1": {
    "ans": null,
@@ -64,7 +66,7 @@
     "model": "v3",
     "raan_at_net": null,
     "site_ref": "種子島宇宙センター (JPN)",
-    "updated_at": "2026-12-24T10:31:06+00:00",
+    "updated_at": "2026-12-25T10:41:21+00:00",
     "warnings": [],
     "zones": [],
     "zones_debris": []

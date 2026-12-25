@@ -1404,7 +1404,7 @@
    "lsp": "Rocket Lab",
    "name": "Electron | BlackSky Gen-3 7",
    "net_first": "2026-12-31T00:00:00Z",
-   "net_last": "2026-12-26T12:45:00Z",
+   "net_last": "2026-12-27T12:15:00Z",
    "orbit": "Low Earth Orbit",
    "pad": "Unknown Pad",
    "pred": {
@@ -1423,7 +1423,7 @@
     "model": "v3",
     "raan_at_net": null,
     "site_ref": "Rocket Lab LC-1 (NZL)",
-    "updated_at": "2026-12-24T10:31:06+00:00",
+    "updated_at": "2026-12-25T10:41:21+00:00",
     "warnings": [],
     "zones": [],
     "zones_debris": [
@@ -9912,7 +9912,7 @@
     "model": "v3",
     "raan_at_net": 99.22,
     "site_ref": "Vandenberg SFB (USA)",
-    "updated_at": "2026-12-24T10:31:06+00:00",
+    "updated_at": "2026-12-25T10:41:21+00:00",
     "warnings": [
      "XII-902/26"
     ],
@@ -17089,7 +17089,7 @@
    "lsp": "SpaceX",
    "name": "Falcon 9 Block 5 | USSF-494",
    "net_first": "2026-12-28T01:48:00Z",
-   "net_last": "2026-12-28T01:48:00Z",
+   "net_last": "2026-12-30T01:20:00Z",
    "orbit": "Low Earth Orbit",
    "pad": "Space Launch Complex 4E",
    "pred": {
@@ -17104,9 +17104,9 @@
     "incl": 69.43,
     "incl_method": "bearing",
     "model": "v3",
-    "raan_at_net": 197.97,
+    "raan_at_net": 192.92,
     "site_ref": "Vandenberg SFB (USA)",
-    "updated_at": "2026-12-24T10:31:06+00:00",
+    "updated_at": "2026-12-25T10:41:21+00:00",
     "warnings": [
      "XII-907/26"
     ],
@@ -20684,6 +20684,72 @@
    "rocket": "Long March 2C",
    "status": "Go for Launch"
   },
+  "2026-long-march-2c-yaogan-51-01-to-03": {
+   "ans": {
+    "checked_at": "2026-12-25T10:41:21+00:00",
+    "cospar": "2026-293",
+    "d_incl": null,
+    "d_raan": null,
+    "identified": true,
+    "incl": 40.0,
+    "incl_spread": 0.0,
+    "n_objects": 2,
+    "objects": [
+     {
+      "incl": "40.00",
+      "intldes": "2026-293B",
+      "name": "ELECTRON R/B",
+      "norad": "101779"
+     },
+     {
+      "incl": "40.00",
+      "intldes": "2026-293A",
+      "name": "LOXSAT/KICK STAGE",
+      "norad": "101778"
+     }
+    ],
+    "raan": 84.94,
+    "raan_epoch": 84.374,
+    "raan_pred": null
+   },
+   "flags": [
+    "no-navwarn",
+    "site-unmapped",
+    "early-tle"
+   ],
+   "frozen_at": "2026-12-25T10:41:21+00:00",
+   "lat": 28.247059,
+   "liftoff": "2026-12-24T14:27:00Z",
+   "location": "Xichang Satellite Launch Center, People's Republic of China",
+   "lon": 102.029008,
+   "lsp": "China Aerospace Science and Technology Corporation",
+   "name": "Long March 2C | Yaogan 51-01 to 03",
+   "net_first": "2026-12-24T14:27:00Z",
+   "net_last": "2026-12-24T14:27:00Z",
+   "orbit": "Low Earth Orbit",
+   "pad": "Launch Complex 3 (LC-3/LA-1)",
+   "pred": {
+    "az_measured": null,
+    "az_used": null,
+    "corridor": [
+     97,
+     104
+    ],
+    "debris_warnings": [],
+    "dir": null,
+    "incl": null,
+    "incl_method": null,
+    "model": "v3",
+    "raan_at_net": null,
+    "site_ref": "西昌衛星発射センター (CHN)",
+    "updated_at": "2026-12-25T10:41:21+00:00",
+    "warnings": [],
+    "zones": [],
+    "zones_debris": []
+   },
+   "rocket": "Long March 2C",
+   "status": "Launch Successful"
+  },
   "2026-long-march-2c-yaogan-51-07-to-09": {
    "ans": {
     "checked_at": "2026-11-07T10:19:06+00:00",
@@ -23706,17 +23772,38 @@
     "az_measured": null,
     "az_used": null,
     "corridor": null,
-    "debris_warnings": [],
+    "debris_warnings": [
+     "HYDROPAC-3826/26"
+    ],
     "dir": null,
     "incl": null,
     "incl_method": null,
     "model": "v3",
     "raan_at_net": null,
     "site_ref": null,
-    "updated_at": "2026-12-24T10:31:06+00:00",
+    "updated_at": "2026-12-25T10:41:21+00:00",
     "warnings": [],
     "zones": [],
-    "zones_debris": []
+    "zones_debris": [
+     [
+      [
+       -5.8933333333333335,
+       162.41533333333334
+      ],
+      [
+       -3.4105,
+       160.31783333333334
+      ],
+      [
+       -2.9433333333333334,
+       160.867
+      ],
+      [
+       -5.4275,
+       162.965
+      ]
+     ]
+    ]
    },
    "rocket": "Smart Dragon 3",
    "status": "Go for Launch"
@@ -26115,7 +26202,7 @@
     "model": "v3",
     "raan_at_net": 181.75,
     "site_ref": "Guiana Space Centre (FRA)",
-    "updated_at": "2026-12-24T10:31:06+00:00",
+    "updated_at": "2026-12-25T10:41:21+00:00",
     "warnings": [
      "IV-2028/26",
      "HYDROPAC-3753/26"
