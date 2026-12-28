@@ -1393,81 +1393,6 @@
    "rocket": "Electron",
    "status": "Go for Launch"
   },
-  "2026-electron-blacksky-gen-3-7": {
-   "ans": null,
-   "flags": [],
-   "frozen_at": null,
-   "lat": -39.260881,
-   "liftoff": null,
-   "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-   "lon": 177.865826,
-   "lsp": "Rocket Lab",
-   "name": "Electron | BlackSky Gen-3 7",
-   "net_first": "2026-12-31T00:00:00Z",
-   "net_last": "2026-12-27T12:15:00Z",
-   "orbit": "Low Earth Orbit",
-   "pad": "Unknown Pad",
-   "pred": {
-    "az_measured": null,
-    "az_used": null,
-    "corridor": [
-     30,
-     200
-    ],
-    "debris_warnings": [
-     "HYDROPAC-3783/26"
-    ],
-    "dir": null,
-    "incl": null,
-    "incl_method": null,
-    "model": "v3",
-    "raan_at_net": null,
-    "site_ref": "Rocket Lab LC-1 (NZL)",
-    "updated_at": "2026-12-27T10:24:12+00:00",
-    "warnings": [],
-    "zones": [],
-    "zones_debris": [
-     [
-      [
-       -36.8,
-       -177.5
-      ],
-      [
-       -34.6,
-       -172.1
-      ],
-      [
-       -35.6,
-       -171.5
-      ],
-      [
-       -37.9,
-       -176.9
-      ]
-     ],
-     [
-      [
-       -32.5,
-       -164.6
-      ],
-      [
-       -31.1,
-       -160.25
-      ],
-      [
-       -32.1,
-       -159.8
-      ],
-      [
-       -33.5,
-       -164.2
-      ]
-     ]
-    ]
-   },
-   "rocket": "Electron",
-   "status": "Go for Launch"
-  },
   "2026-electron-happily-ever-faster-blacksky-gen-3-5": {
    "ans": {
     "checked_at": "2026-10-27T09:04:51+00:00",
@@ -2219,6 +2144,85 @@
     "updated_at": "2026-06-27T03:15:00+00:00",
     "warnings": [],
     "zones": []
+   },
+   "rocket": "Electron",
+   "status": "Launch Successful"
+  },
+  "2026-electron-the-fast-and-the-curious-blacksky-gen-3-7": {
+   "ans": null,
+   "flags": [
+    "renamed",
+    "no-navwarn",
+    "ambiguous-cospar"
+   ],
+   "frozen_at": "2026-12-28T11:40:51+00:00",
+   "lat": -39.260881,
+   "liftoff": "2026-12-27T13:56:00Z",
+   "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+   "lon": 177.865826,
+   "lsp": "Rocket Lab",
+   "name": "Electron | The Fast And The Curious (BlackSky Gen-3 7)",
+   "net_first": "2026-12-31T00:00:00Z",
+   "net_last": "2026-12-27T13:56:00Z",
+   "orbit": "Low Earth Orbit",
+   "pad": "Unknown Pad",
+   "pred": {
+    "az_measured": null,
+    "az_used": null,
+    "corridor": [
+     30,
+     200
+    ],
+    "debris_warnings": [
+     "HYDROPAC-3783/26"
+    ],
+    "dir": null,
+    "incl": null,
+    "incl_method": null,
+    "model": "v3",
+    "raan_at_net": null,
+    "site_ref": "Rocket Lab LC-1 (NZL)",
+    "updated_at": "2026-12-28T11:40:51+00:00",
+    "warnings": [],
+    "zones": [],
+    "zones_debris": [
+     [
+      [
+       -36.8,
+       -177.5
+      ],
+      [
+       -34.6,
+       -172.1
+      ],
+      [
+       -35.6,
+       -171.5
+      ],
+      [
+       -37.9,
+       -176.9
+      ]
+     ],
+     [
+      [
+       -32.5,
+       -164.6
+      ],
+      [
+       -31.1,
+       -160.25
+      ],
+      [
+       -32.1,
+       -159.8
+      ],
+      [
+       -33.5,
+       -164.2
+      ]
+     ]
+    ]
    },
    "rocket": "Electron",
    "status": "Launch Successful"
@@ -9886,7 +9890,9 @@
   },
   "2026-falcon-9-block-5-starlink-group-15-21": {
    "ans": null,
-   "flags": [],
+   "flags": [
+    "ambiguous-cospar"
+   ],
    "frozen_at": "2026-12-27T10:24:12+00:00",
    "lat": 34.632,
    "liftoff": "2026-12-26T22:28:02Z",
@@ -17141,7 +17147,7 @@
     "model": "v3",
     "raan_at_net": 192.92,
     "site_ref": "Vandenberg SFB (USA)",
-    "updated_at": "2026-12-27T10:24:12+00:00",
+    "updated_at": "2026-12-28T11:40:51+00:00",
     "warnings": [
      "XII-907/26"
     ],
@@ -21644,8 +21650,66 @@
    "status": "Launch Successful"
   },
   "2026-long-march-4b-yaogan-56-04-to-09": {
-   "ans": null,
-   "flags": [],
+   "ans": {
+    "checked_at": "2026-12-28T11:40:51+00:00",
+    "cospar": "2026-296",
+    "d_incl": -8.31,
+    "d_raan": 23.369,
+    "identified": true,
+    "incl": 45.0,
+    "incl_spread": 0.0,
+    "n_objects": 7,
+    "objects": [
+     {
+      "incl": "45.09",
+      "intldes": "2026-296G",
+      "name": "CZ-4B R/B",
+      "norad": "101792"
+     },
+     {
+      "incl": "45.00",
+      "intldes": "2026-296F",
+      "name": "OBJECT F",
+      "norad": "101791"
+     },
+     {
+      "incl": "45.00",
+      "intldes": "2026-296E",
+      "name": "OBJECT E",
+      "norad": "101790"
+     },
+     {
+      "incl": "45.00",
+      "intldes": "2026-296D",
+      "name": "OBJECT D",
+      "norad": "101789"
+     },
+     {
+      "incl": "45.00",
+      "intldes": "2026-296C",
+      "name": "OBJECT C",
+      "norad": "101788"
+     },
+     {
+      "incl": "45.00",
+      "intldes": "2026-296B",
+      "name": "OBJECT B",
+      "norad": "101787"
+     },
+     {
+      "incl": "45.00",
+      "intldes": "2026-296A",
+      "name": "OBJECT A",
+      "norad": "101786"
+     }
+    ],
+    "raan": 253.958,
+    "raan_epoch": 252.23,
+    "raan_pred": 230.589
+   },
+   "flags": [
+    "early-tle"
+   ],
    "frozen_at": "2026-12-27T10:24:12+00:00",
    "lat": 40.960482,
    "liftoff": "2026-12-26T11:40:00Z",
@@ -23884,7 +23948,8 @@
   "2026-smart-dragon-3-geely-constellation-group-07": {
    "ans": null,
    "flags": [
-    "no-navwarn"
+    "no-navwarn",
+    "ambiguous-cospar"
    ],
    "frozen_at": "2026-12-27T10:24:12+00:00",
    "lat": 36.631333,
@@ -26331,7 +26396,7 @@
     "model": "v3",
     "raan_at_net": 181.75,
     "site_ref": "Guiana Space Centre (FRA)",
-    "updated_at": "2026-12-27T10:24:12+00:00",
+    "updated_at": "2026-12-28T11:40:51+00:00",
     "warnings": [
      "IV-2028/26",
      "HYDROPAC-3753/26"
