@@ -30,7 +30,7 @@
     "model": "v3",
     "raan_at_net": 81.05,
     "site_ref": "Vandenberg SFB (USA)",
-    "updated_at": "2026-12-28T11:40:51+00:00",
+    "updated_at": "2026-12-29T11:10:24+00:00",
     "warnings": [
      "XII-909/26"
     ],
@@ -183,7 +183,7 @@
     "model": "v3",
     "raan_at_net": null,
     "site_ref": "種子島宇宙センター (JPN)",
-    "updated_at": "2026-12-28T11:40:51+00:00",
+    "updated_at": "2026-12-29T11:10:24+00:00",
     "warnings": [],
     "zones": [],
     "zones_debris": []
@@ -219,7 +219,7 @@
     "model": "v3",
     "raan_at_net": null,
     "site_ref": "海南商業宇宙発射場 (CHN)",
-    "updated_at": "2026-12-28T11:40:51+00:00",
+    "updated_at": "2026-12-29T11:10:24+00:00",
     "warnings": [],
     "zones": [],
     "zones_debris": []
