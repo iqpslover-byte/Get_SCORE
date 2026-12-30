@@ -17119,10 +17119,12 @@
   },
   "2026-falcon-9-block-5-ussf-494": {
    "ans": null,
-   "flags": [],
-   "frozen_at": null,
+   "flags": [
+    "vanished-before-status"
+   ],
+   "frozen_at": "2026-12-30T10:51:17+00:00",
    "lat": 34.632,
-   "liftoff": null,
+   "liftoff": "2026-12-30T01:20:00Z",
    "location": "Vandenberg SFB, CA, USA",
    "lon": -120.611,
    "lsp": "SpaceX",
@@ -26396,10 +26398,67 @@
    "status": "To Be Determined"
   },
   "2026-vega-c-iride-1": {
-   "ans": null,
+   "ans": {
+    "checked_at": "2026-12-30T10:51:17+00:00",
+    "cospar": "2026-300",
+    "d_incl": 17.08,
+    "d_raan": 5.433,
+    "identified": true,
+    "incl": 48.99,
+    "incl_spread": 0.0,
+    "n_objects": 7,
+    "objects": [
+     {
+      "incl": "48.99",
+      "intldes": "2026-300G",
+      "name": "OBJECT G",
+      "norad": "101841"
+     },
+     {
+      "incl": "48.99",
+      "intldes": "2026-300F",
+      "name": "OBJECT F",
+      "norad": "101840"
+     },
+     {
+      "incl": "48.99",
+      "intldes": "2026-300E",
+      "name": "OBJECT E",
+      "norad": "101839"
+     },
+     {
+      "incl": "48.99",
+      "intldes": "2026-300D",
+      "name": "OBJECT D",
+      "norad": "101838"
+     },
+     {
+      "incl": "48.99",
+      "intldes": "2026-300C",
+      "name": "OBJECT C",
+      "norad": "101837"
+     },
+     {
+      "incl": "48.99",
+      "intldes": "2026-300B",
+      "name": "OBJECT B",
+      "norad": "101836"
+     },
+     {
+      "incl": "48.99",
+      "intldes": "2026-300A",
+      "name": "OBJECT A",
+      "norad": "101835"
+     }
+    ],
+    "raan": 187.172,
+    "raan_epoch": 183.266,
+    "raan_pred": 181.739
+   },
    "flags": [
     "vanished-before-status",
-    "ambiguous-cospar"
+    "ambiguous-cospar",
+    "early-tle"
    ],
    "frozen_at": "2026-12-29T11:10:24+00:00",
    "lat": 5.236,
