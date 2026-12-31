@@ -1438,10 +1438,13 @@
   },
   "2026-electron-iqps-launch-11": {
    "ans": null,
-   "flags": [],
-   "frozen_at": null,
+   "flags": [
+    "vanished-before-status",
+    "no-navwarn"
+   ],
+   "frozen_at": "2026-12-31T11:07:26+00:00",
    "lat": -39.260881,
-   "liftoff": null,
+   "liftoff": "2026-12-31T00:00:00Z",
    "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
    "lon": 177.865826,
    "lsp": "Rocket Lab",
@@ -1540,10 +1543,13 @@
   },
   "2026-electron-loxsat-1": {
    "ans": null,
-   "flags": [],
-   "frozen_at": null,
+   "flags": [
+    "vanished-before-status",
+    "no-navwarn"
+   ],
+   "frozen_at": "2026-12-31T11:07:26+00:00",
    "lat": -39.260881,
-   "liftoff": null,
+   "liftoff": "2026-12-31T00:00:00Z",
    "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
    "lon": 177.865826,
    "lsp": "Rocket Lab",
@@ -4104,10 +4110,13 @@
   },
   "2026-falcon-9-block-5-globalstar-2-r-mission-2-x-9": {
    "ans": null,
-   "flags": [],
-   "frozen_at": null,
+   "flags": [
+    "vanished-before-status",
+    "no-navwarn"
+   ],
+   "frozen_at": "2026-12-31T11:07:26+00:00",
    "lat": 28.56194122,
-   "liftoff": null,
+   "liftoff": "2026-12-31T00:00:00Z",
    "location": "Cape Canaveral SFS, FL, USA",
    "lon": -80.57735736,
    "lsp": "SpaceX",
@@ -4876,10 +4885,13 @@
   },
   "2026-falcon-9-block-5-nrol-195": {
    "ans": null,
-   "flags": [],
-   "frozen_at": null,
+   "flags": [
+    "vanished-before-status",
+    "no-navwarn"
+   ],
+   "frozen_at": "2026-12-31T11:07:26+00:00",
    "lat": 34.632,
-   "liftoff": null,
+   "liftoff": "2026-12-31T00:00:00Z",
    "location": "Vandenberg SFB, CA, USA",
    "lon": -120.611,
    "lsp": "SpaceX",
@@ -5698,10 +5710,13 @@
   },
   "2026-falcon-9-block-5-sda-tranche-1-tracking-layer-a": {
    "ans": null,
-   "flags": [],
-   "frozen_at": null,
+   "flags": [
+    "vanished-before-status",
+    "no-navwarn"
+   ],
+   "frozen_at": "2026-12-31T11:07:26+00:00",
    "lat": 34.632,
-   "liftoff": null,
+   "liftoff": "2026-12-31T00:00:00Z",
    "location": "Vandenberg SFB, CA, USA",
    "lon": -120.611,
    "lsp": "SpaceX",
@@ -5735,11 +5750,13 @@
   "2026-falcon-9-block-5-sda-tranche-1-tracking-layer-c": {
    "ans": null,
    "flags": [
-    "backtest"
+    "backtest",
+    "vanished-before-status",
+    "no-navwarn"
    ],
-   "frozen_at": null,
+   "frozen_at": "2026-12-31T11:07:26+00:00",
    "lat": 34.632,
-   "liftoff": null,
+   "liftoff": "2026-12-31T00:00:00Z",
    "location": "Vandenberg SFB, CA, USA",
    "lon": -120.611,
    "lsp": "SpaceX",
@@ -5772,10 +5789,13 @@
   },
   "2026-falcon-9-block-5-sda-tranche-1-tracking-layer-d": {
    "ans": null,
-   "flags": [],
-   "frozen_at": null,
+   "flags": [
+    "vanished-before-status",
+    "no-navwarn"
+   ],
+   "frozen_at": "2026-12-31T11:07:26+00:00",
    "lat": 34.632,
-   "liftoff": null,
+   "liftoff": "2026-12-31T00:00:00Z",
    "location": "Vandenberg SFB, CA, USA",
    "lon": -120.611,
    "lsp": "SpaceX",
@@ -6157,11 +6177,13 @@
   "2026-falcon-9-block-5-sda-tranche-1-transport-layer-d": {
    "ans": null,
    "flags": [
-    "backtest"
+    "backtest",
+    "vanished-before-status",
+    "no-navwarn"
    ],
-   "frozen_at": null,
+   "frozen_at": "2026-12-31T11:07:26+00:00",
    "lat": 34.632,
-   "liftoff": null,
+   "liftoff": "2026-12-31T00:00:00Z",
    "location": "Vandenberg SFB, CA, USA",
    "lon": -120.611,
    "lsp": "SpaceX",
@@ -6570,11 +6592,13 @@
   "2026-falcon-9-block-5-sda-tranche-1-transport-layer-f": {
    "ans": null,
    "flags": [
-    "backtest"
+    "backtest",
+    "vanished-before-status",
+    "no-navwarn"
    ],
-   "frozen_at": null,
+   "frozen_at": "2026-12-31T11:07:26+00:00",
    "lat": 34.632,
-   "liftoff": null,
+   "liftoff": "2026-12-31T00:00:00Z",
    "location": "Vandenberg SFB, CA, USA",
    "lon": -120.611,
    "lsp": "SpaceX",
@@ -9591,10 +9615,13 @@
   },
   "2026-falcon-9-block-5-starlink-group-15-19": {
    "ans": null,
-   "flags": [],
-   "frozen_at": null,
+   "flags": [
+    "vanished-before-status",
+    "no-navwarn"
+   ],
+   "frozen_at": "2026-12-31T11:07:26+00:00",
    "lat": 34.632,
-   "liftoff": null,
+   "liftoff": "2026-12-30T18:21:00Z",
    "location": "Vandenberg SFB, CA, USA",
    "lon": -120.611,
    "lsp": "SpaceX",
@@ -9889,7 +9916,141 @@
    "status": "Launch Successful"
   },
   "2026-falcon-9-block-5-starlink-group-15-21": {
-   "ans": null,
+   "ans": {
+    "checked_at": "2026-12-31T11:07:26+00:00",
+    "cospar": "2026-297",
+    "d_incl": 0.57,
+    "d_raan": 1.066,
+    "identified": true,
+    "incl": 70.0,
+    "incl_spread": 0.01,
+    "n_objects": 27,
+    "objects": [
+     {
+      "incl": "70.00",
+      "intldes": "2026-297AC",
+      "name": "STARLINK-38519",
+      "norad": "101819"
+     },
+     {
+      "incl": "70.00",
+      "intldes": "2026-297AB",
+      "name": "STARLINK-38518",
+      "norad": "101818"
+     },
+     {
+      "incl": "70.00",
+      "intldes": "2026-297AA",
+      "name": "STARLINK-38517",
+      "norad": "101817"
+     },
+     {
+      "incl": "70.00",
+      "intldes": "2026-297Z",
+      "name": "STARLINK-38516",
+      "norad": "101816"
+     },
+     {
+      "incl": "70.00",
+      "intldes": "2026-297Y",
+      "name": "STARLINK-38515",
+      "norad": "101815"
+     },
+     {
+      "incl": "70.00",
+      "intldes": "2026-297X",
+      "name": "STARLINK-38514",
+      "norad": "101814"
+     },
+     {
+      "incl": "70.00",
+      "intldes": "2026-297W",
+      "name": "STARLINK-38513",
+      "norad": "101813"
+     },
+     {
+      "incl": "70.00",
+      "intldes": "2026-297V",
+      "name": "STARLINK-38512",
+      "norad": "101812"
+     },
+     {
+      "incl": "70.00",
+      "intldes": "2026-297U",
+      "name": "STARLINK-38511",
+      "norad": "101811"
+     },
+     {
+      "incl": "70.01",
+      "intldes": "2026-297T",
+      "name": "STARLINK-38510",
+      "norad": "101810"
+     },
+     {
+      "incl": "70.00",
+      "intldes": "2026-297S",
+      "name": "STARLINK-38509",
+      "norad": "101809"
+     },
+     {
+      "incl": "70.00",
+      "intldes": "2026-297R",
+      "name": "STARLINK-38508",
+      "norad": "101808"
+     },
+     {
+      "incl": "70.00",
+      "intldes": "2026-297Q",
+      "name": "STARLINK-38506",
+      "norad": "101807"
+     },
+     {
+      "incl": "70.00",
+      "intldes": "2026-297P",
+      "name": "STARLINK-38497",
+      "norad": "101806"
+     },
+     {
+      "incl": "70.00",
+      "intldes": "2026-297N",
+      "name": "STARLINK-38496",
+      "norad": "101805"
+     },
+     {
+      "incl": "70.00",
+      "intldes": "2026-297M",
+      "name": "STARLINK-38494",
+      "norad": "101804"
+     },
+     {
+      "incl": "70.00",
+      "intldes": "2026-297L",
+      "name": "STARLINK-38487",
+      "norad": "101803"
+     },
+     {
+      "incl": "70.00",
+      "intldes": "2026-297K",
+      "name": "STARLINK-38482",
+      "norad": "101802"
+     },
+     {
+      "incl": "70.00",
+      "intldes": "2026-297J",
+      "name": "STARLINK-38453",
+      "norad": "101801"
+     },
+     {
+      "incl": "70.00",
+      "intldes": "2026-297H",
+      "name": "STARLINK-38443",
+      "norad": "101800"
+     }
+    ],
+    "raan": 147.931,
+    "raan_epoch": 136.224,
+    "raan_pred": 146.865
+   },
    "flags": [
     "ambiguous-cospar"
    ],
@@ -15494,11 +15655,13 @@
   "2026-falcon-9-block-5-ussf-31": {
    "ans": null,
    "flags": [
-    "non-leo"
+    "non-leo",
+    "vanished-before-status",
+    "no-navwarn"
    ],
-   "frozen_at": null,
+   "frozen_at": "2026-12-31T11:07:26+00:00",
    "lat": 28.458,
-   "liftoff": null,
+   "liftoff": "2026-12-31T00:00:00Z",
    "location": "Cape Canaveral SFS, FL, USA",
    "lon": -80.528,
    "lsp": "SpaceX",
@@ -18088,10 +18251,13 @@
   },
   "2026-gravity-2-demo-flight": {
    "ans": null,
-   "flags": [],
-   "frozen_at": null,
+   "flags": [
+    "vanished-before-status",
+    "no-navwarn"
+   ],
+   "frozen_at": "2026-12-31T11:07:26+00:00",
    "lat": 36.676794,
-   "liftoff": null,
+   "liftoff": "2026-12-31T00:00:00Z",
    "location": "Haiyang Oriental Spaceport",
    "lon": 121.235103,
    "lsp": "Orienspace Technology",
@@ -18890,10 +19056,13 @@
   },
   "2026-haste-leidos-4": {
    "ans": null,
-   "flags": [],
-   "frozen_at": null,
+   "flags": [
+    "vanished-before-status",
+    "no-navwarn"
+   ],
+   "frozen_at": "2026-12-31T11:07:26+00:00",
    "lat": 37.833262,
-   "liftoff": null,
+   "liftoff": "2026-12-31T00:00:00Z",
    "location": "Wallops Flight Facility, Virginia, USA",
    "lon": -75.488235,
    "lsp": "Rocket Lab",
@@ -18926,10 +19095,13 @@
   },
   "2026-haste-leidos-5": {
    "ans": null,
-   "flags": [],
-   "frozen_at": null,
+   "flags": [
+    "vanished-before-status",
+    "no-navwarn"
+   ],
+   "frozen_at": "2026-12-31T11:07:26+00:00",
    "lat": 37.833262,
-   "liftoff": null,
+   "liftoff": "2026-12-31T00:00:00Z",
    "location": "Wallops Flight Facility, Virginia, USA",
    "lon": -75.488235,
    "lsp": "Rocket Lab",
@@ -18962,10 +19134,13 @@
   },
   "2026-hyperbola-3-demo-flight": {
    "ans": null,
-   "flags": [],
-   "frozen_at": null,
+   "flags": [
+    "vanished-before-status",
+    "no-navwarn"
+   ],
+   "frozen_at": "2026-12-31T11:07:26+00:00",
    "lat": 19.59755,
-   "liftoff": null,
+   "liftoff": "2026-12-31T00:00:00Z",
    "location": "Wenchang Space Launch Site, People's Republic of China",
    "lon": 110.936481,
    "lsp": "i-Space",
@@ -20000,10 +20175,13 @@
   },
   "2026-long-march-10a-demo-flight": {
    "ans": null,
-   "flags": [],
-   "frozen_at": null,
+   "flags": [
+    "vanished-before-status",
+    "no-navwarn"
+   ],
+   "frozen_at": "2026-12-31T11:07:26+00:00",
    "lat": 19.610019,
-   "liftoff": null,
+   "liftoff": "2026-12-31T00:00:00Z",
    "location": "Wenchang Space Launch Site, People's Republic of China",
    "lon": 110.944443,
    "lsp": "China Aerospace Science and Technology Corporation",
@@ -20711,10 +20889,13 @@
   },
   "2026-long-march-12a-flight-2": {
    "ans": null,
-   "flags": [],
-   "frozen_at": null,
+   "flags": [
+    "vanished-before-status",
+    "no-navwarn"
+   ],
+   "frozen_at": "2026-12-31T11:07:26+00:00",
    "lat": 40.891596,
-   "liftoff": null,
+   "liftoff": "2026-12-31T00:00:00Z",
    "location": "Jiuquan Satellite Launch Center, People's Republic of China",
    "lon": 100.217289,
    "lsp": "China Aerospace Science and Technology Corporation",
@@ -23523,10 +23704,13 @@
   },
   "2026-mir-demo-flight": {
    "ans": null,
-   "flags": [],
-   "frozen_at": null,
+   "flags": [
+    "vanished-before-status",
+    "no-navwarn"
+   ],
+   "frozen_at": "2026-12-31T11:07:26+00:00",
    "lat": 33.216667,
-   "liftoff": null,
+   "liftoff": "2026-12-31T00:00:00Z",
    "location": "Sea Launch",
    "lon": 126.366667,
    "lsp": "Agency for Defense Development",
@@ -23558,11 +23742,13 @@
    "ans": null,
    "flags": [
     "suborbital",
-    "backtest"
+    "backtest",
+    "vanished-before-status",
+    "no-navwarn"
    ],
-   "frozen_at": null,
+   "frozen_at": "2026-12-31T11:07:26+00:00",
    "lat": 36.664312,
-   "liftoff": null,
+   "liftoff": "2026-12-31T00:00:00Z",
    "location": "Haiyang Oriental Spaceport",
    "lon": 121.188333,
    "lsp": "Deep Blue Aerospace",
@@ -24785,10 +24971,13 @@
   },
   "2026-sslv-aayulsat-1a-others": {
    "ans": null,
-   "flags": [],
-   "frozen_at": null,
+   "flags": [
+    "vanished-before-status",
+    "no-navwarn"
+   ],
+   "frozen_at": "2026-12-31T11:07:26+00:00",
    "lat": 13.733,
-   "liftoff": null,
+   "liftoff": "2026-12-31T00:00:00Z",
    "location": "Satish Dhawan Space Centre, India",
    "lon": 80.235,
    "lsp": "Indian Space Research Organization",
@@ -26365,11 +26554,13 @@
    "ans": null,
    "flags": [
     "suborbital",
-    "backtest"
+    "backtest",
+    "vanished-before-status",
+    "no-navwarn"
    ],
-   "frozen_at": null,
+   "frozen_at": "2026-12-31T11:07:26+00:00",
    "lat": 67.877368,
-   "liftoff": null,
+   "liftoff": "2026-12-31T00:00:00Z",
    "location": "Esrange Space Center",
    "lon": 21.165001,
    "lsp": "European Space Agency",
@@ -26861,10 +27052,13 @@
   },
   "2026-vikram-i-nila-iii-scope": {
    "ans": null,
-   "flags": [],
-   "frozen_at": null,
+   "flags": [
+    "vanished-before-status",
+    "no-navwarn"
+   ],
+   "frozen_at": "2026-12-31T11:07:26+00:00",
    "lat": 13.733,
-   "liftoff": null,
+   "liftoff": "2026-12-31T00:00:00Z",
    "location": "Satish Dhawan Space Centre, India",
    "lon": 80.235,
    "lsp": "Skyroot Aerospace",
